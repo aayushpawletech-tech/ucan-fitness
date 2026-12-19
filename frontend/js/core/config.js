@@ -19,9 +19,9 @@ const BRAND = {
     },
 
     social: {
-        facebook: "https://www.facebook.com/share/1JmjBUsjSp/",
-        instagram: "//www.instagram.com/ucan.fitness/",
-        google: "https://www.google.com/search?q=U-CAN+FITNESS+only+for+ladies"
+    facebook: "https://www.facebook.com/share/1JmjBUsjSp/",
+    instagram: "https://www.instagram.com/ucan.fitness/",
+    google: "https://www.google.com/search?q=U-CAN+FITNESS+only+for+ladies"
     }
 
 };

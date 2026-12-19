@@ -28,7 +28,10 @@ async function loadComponent(elementId, filePath) {
     try {
 
         const response = await fetch(
-            new URL(filePath, ROOT_URL)
+            new URL(filePath, ROOT_URL),
+            {
+                cache: "no-store"
+            }
         );
 
         if (!response.ok) {
@@ -143,6 +146,8 @@ window.addEventListener(
 
 // ================= SOCIAL MEDIA =================
 
+// ================= SOCIAL MEDIA =================
+
 function initializeSocialLinks() {
 
     document.querySelectorAll("[data-social]")
@@ -152,9 +157,17 @@ function initializeSocialLinks() {
 
             const url = BRAND.social[platform];
 
-            if (url) {
+            if (url && url.trim()) {
 
                 link.href = url;
+
+                link.hidden = false;
+
+                link.classList.remove("d-none");
+
+                link.target = "_blank";
+
+                link.rel = "noopener noreferrer";
 
             } else {
 

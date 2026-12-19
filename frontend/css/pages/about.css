@@ -1,0 +1,125 @@
+/* ================= ABOUT BRAND LOGO ================= */
+
+.about-brand-logo {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* ================= BRAND VALUE CARDS ================= */
+
+.value-card {
+    border-radius: 12px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(194, 24, 91, 0.12) !important;
+}
+
+.value-icon {
+    font-size: 42px;
+    color: var(--brand-accent);
+}
+
+
+/* ================= FEATURE CARDS ================= */
+
+.feature-card {
+    background-color: var(--brand-white);
+
+    transition:
+        border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: var(--brand-accent) !important;
+    background-color: var(--brand-light);
+}
+
+
+/* ================= TRAINER CARD ================= */
+
+.trainer-card {
+    border-radius: 15px;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.trainer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(194, 24, 91, 0.12) !important;
+}
+
+
+/* ================= TRAINER AVATAR ================= */
+
+.trainer-avatar {
+    width: 120px;
+    height: 120px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background-color: var(--brand-light);
+    border: 2px solid var(--brand-accent);
+}
+
+.trainer-avatar i {
+    font-size: 55px;
+    color: var(--brand-accent);
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .about-brand-logo {
+        width: 220px;
+    }
+
+    .value-icon {
+        font-size: 36px;
+    }
+
+    .trainer-avatar {
+        width: 100px;
+        height: 100px;
+    }
+
+    .trainer-avatar i {
+        font-size: 45px;
+    }
+
+}
+
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .value-card,
+    .trainer-card,
+    .feature-card {
+        transition: none;
+    }
+
+    .value-card:hover,
+    .trainer-card:hover {
+        transform: none;
+    }
+
+}

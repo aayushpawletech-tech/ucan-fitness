@@ -1,0 +1,832 @@
+/* ================= HOME TYPOGRAPHY ================= */
+
+.home-heading {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 800;
+    line-height: 0.98;
+    letter-spacing: -0.5px;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    background-color: var(--brand-dark);
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.94) 0%,
+            rgba(0, 0, 0, 0.65) 40%,
+            rgba(0, 0, 0, 0.08) 100%
+        ),
+        url("../../assets/images/banners/hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-row {
+    min-height: 680px;
+    padding: 60px 0;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 16px;
+
+    color: white;
+    background: rgba(194, 24, 91, 0.18);
+
+    border: 1px solid rgba(255, 92, 157, 0.5);
+    border-radius: 4px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.hero-label i {
+    color: #ff5c9d;
+}
+
+.hero-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(70px, 8vw, 120px);
+    font-weight: 900;
+    line-height: 0.86;
+    letter-spacing: -1px;
+}
+
+.hero-highlight {
+    color: #ff5c9d;
+}
+
+.hero-section .lead {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 550px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ================= HERO BUTTONS ================= */
+
+.hero-section .btn,
+.home-cta .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 58px;
+    padding: 15px 26px;
+    gap: 12px;
+
+    font-weight: 700;
+    font-size: 15px;
+
+    border-radius: 5px;
+
+    transition: transform 0.25s ease;
+}
+
+.hero-section .btn:hover,
+.home-cta .btn:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ================= HERO BENEFITS ================= */
+
+.hero-benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 22px;
+}
+
+.hero-benefits span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.hero-benefits i {
+    color: #ff5c9d;
+}
+
+
+/* ================= FITNESS STRIP ================= */
+
+.fitness-strip {
+    background: var(--brand-accent);
+    color: white;
+    padding: 22px 0;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.fitness-strip i {
+    font-size: 18px;
+    margin-right: 6px;
+}
+
+
+/* ================= ABOUT VISUAL ================= */
+
+.about-visual {
+    position: relative;
+
+    min-height: 420px;
+    padding: 45px 25px 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #151515;
+
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(194, 24, 91, 0.20),
+            transparent
+        ),
+        url("../../assets/images/about/fitness-about.png");
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 8px;
+    overflow: hidden;
+    border-bottom: 6px solid var(--brand-accent);
+}
+
+.about-logo {
+    width: 260px;
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+
+.about-visual-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+
+    color: white;
+}
+
+.about-point {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-point i {
+    color: var(--brand-accent);
+    font-size: 22px;
+}
+
+
+/* ================= FACILITY TILES ================= */
+
+.facility-tile {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    min-height: 350px;
+    height: 100%;
+
+    padding: 25px;
+
+    color: white;
+    background-color: #202020;
+
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.10),
+            rgba(0, 0, 0, 0.94)
+        ),
+        var(--facility-image, none);
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 8px;
+    border-bottom: 4px solid var(--brand-accent);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.strength-tile {
+    --facility-image:
+        url("../../assets/images/facilities/strength.png");
+}
+
+.cardio-tile {
+    --facility-image:
+        url("../../assets/images/facilities/cardio.png");
+}
+
+.training-tile {
+    --facility-image:
+        url("../../assets/images/facilities/personal-training.png");
+}
+
+.diet-tile {
+    --facility-image:
+        url("../../assets/images/facilities/diet-counselling.png");
+}
+
+.facility-tile:hover {
+    color: white;
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(194, 24, 91, 0.2);
+}
+
+.facility-number {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.facility-tile-content > i {
+    font-size: 34px;
+    color: #ff5c9d;
+}
+
+.facility-tile h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.facility-tile p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.facility-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #ff5c9d;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+
+/* ================= FITNESS GOALS ================= */
+
+.goal-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 145px;
+
+    gap: 14px;
+    padding: 18px 10px;
+
+    background: white;
+    color: var(--brand-dark);
+
+    border: 1px solid #e7e7e7;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.goal-card i {
+    font-size: 34px;
+    color: var(--brand-accent);
+}
+
+.goal-card:hover {
+    background: var(--brand-light);
+    border-color: var(--brand-accent);
+}
+
+.goal-card.active {
+    background: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: white;
+}
+
+.goal-card.active i {
+    color: white;
+}
+
+.goal-result {
+    background: var(--brand-light);
+    border-left: 5px solid var(--brand-accent);
+    padding: 25px;
+    border-radius: 6px;
+}
+
+
+/* ================= MEMBERSHIP ================= */
+
+.membership-section {
+    background:
+        radial-gradient(
+            ellipse at top,
+            #32101f,
+            #101010 65%
+        );
+}
+
+.membership-section .section-label {
+    color: #ff5c9d;
+}
+
+.membership-card {
+    display: flex;
+    flex-direction: column;
+
+    background: #1c1c1c;
+    color: white;
+
+    padding: 35px 28px;
+
+    border: 1px solid #383838;
+    border-radius: 10px;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.membership-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff5c9d;
+}
+
+.featured-plan {
+    background:
+        linear-gradient(
+            145deg,
+            #381020,
+            #1c1c1c
+        );
+
+    border: 2px solid var(--brand-accent);
+}
+
+.plan-label {
+    color: #ff5c9d;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.plan-duration {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 100px;
+    font-weight: 800;
+    line-height: 1;
+
+    margin: 25px 0;
+}
+
+.plan-duration span {
+    font-size: 25px;
+    font-weight: 700;
+    color: #ff5c9d;
+}
+
+.membership-card p {
+    color: #c4c4c4;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.membership-card .btn {
+    padding: 13px;
+    font-weight: 600;
+}
+
+
+/* ================= BMI CALCULATOR ================= */
+
+.bmi-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+
+    padding: 20px;
+
+    border-left: 4px solid var(--brand-accent);
+    background: white;
+    border-radius: 6px;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.bmi-information i {
+    color: var(--brand-accent);
+    font-size: 22px;
+}
+
+.bmi-card {
+    background: white;
+    padding: 35px;
+
+    border-radius: 12px;
+    border-top: 5px solid var(--brand-accent);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+#bmiForm .form-label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#bmiForm .form-control,
+#bmiForm .form-select {
+    min-height: 50px;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+#bmiForm .form-control:focus,
+#bmiForm .form-select:focus {
+    border-color: var(--brand-accent);
+    box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+
+.bmi-result {
+    background: var(--brand-light);
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    border-left: 4px solid var(--brand-accent);
+}
+
+.bmi-value {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 65px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--brand-accent);
+}
+
+
+/* ================= GYM TIMINGS ================= */
+
+.timing-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 15px 25px;
+}
+
+.timing-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+    padding: 22px 0;
+
+    font-size: 14px;
+}
+
+.timing-row:not(:last-child) {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.timing-row i {
+    color: var(--brand-accent);
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.timing-row strong {
+    color: var(--brand-accent);
+}
+
+.gym-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 18px;
+
+    border-radius: 30px;
+    background: #eeeeee;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #777777;
+}
+
+.gym-status.is-open {
+    color: #146c43;
+    background: #e6f6ed;
+}
+
+.gym-status.is-open .status-dot {
+    background: #198754;
+}
+
+.gym-status.is-closed {
+    color: #a61b29;
+    background: #fce8eb;
+}
+
+.gym-status.is-closed .status-dot {
+    background: #dc3545;
+}
+
+
+/* ================= FAQ ================= */
+
+.gym-faq .accordion-item {
+    margin-bottom: 12px;
+
+    border: 1px solid #eadbe2;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.gym-faq .accordion-button {
+    padding: 20px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.gym-faq .accordion-button:not(.collapsed) {
+    color: var(--brand-accent);
+    background: var(--brand-light);
+    box-shadow: none;
+}
+
+.gym-faq .accordion-button:focus {
+    box-shadow: inset 0 0 0 2px var(--brand-accent);
+}
+
+.gym-faq .accordion-body {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ================= FINAL CTA ================= */
+
+.home-cta {
+    background:
+        linear-gradient(
+            120deg,
+            #101010 0%,
+            #5c0c2d 45%,
+            #c2185b 100%
+        );
+}
+
+.cta-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.home-cta .home-heading {
+    font-size: clamp(48px, 7vw, 90px);
+}
+
+.home-cta p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.home-cta .btn-light {
+    color: var(--brand-accent);
+}
+
+
+/* ================= ACCESSIBILITY ================= */
+
+.goal-card:focus-visible,
+.facility-tile:focus-visible {
+    outline: 3px solid var(--brand-accent);
+    outline-offset: 4px;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 991px) {
+
+    .hero-row {
+        min-height: 600px;
+    }
+
+    .hero-title {
+        font-size: clamp(65px, 10vw, 100px);
+    }
+
+    .hero-section {
+        background-position: 65% center;
+    }
+
+    .facility-tile {
+        min-height: 320px;
+    }
+
+    .membership-card {
+        padding: 25px 20px;
+    }
+
+    .plan-duration {
+        font-size: 75px;
+    }
+
+    .plan-duration span {
+        font-size: 20px;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        background-position: 70% center;
+
+        background-image:
+            linear-gradient(
+                rgba(0, 0, 0, 0.60),
+                rgba(0, 0, 0, 0.88)
+            ),
+            url("../../assets/images/banners/hero.png");
+    }
+
+    .hero-row {
+        min-height: 580px;
+        padding: 45px 0;
+    }
+
+    .hero-title {
+        font-size: clamp(60px, 12vw, 85px);
+    }
+
+    .hero-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-section .lead {
+        font-size: 15px;
+    }
+
+    .hero-benefits {
+        gap: 12px;
+    }
+
+    .hero-benefits span {
+        font-size: 11px;
+    }
+
+    .fitness-strip {
+        font-size: 17px;
+    }
+
+    .fitness-strip i {
+        font-size: 14px;
+    }
+
+    .about-visual {
+        min-height: 320px;
+    }
+
+    .about-logo {
+        width: 200px;
+    }
+
+    .about-visual-caption {
+        font-size: 28px;
+    }
+
+    .goal-card {
+        min-height: 125px;
+    }
+
+    .bmi-card {
+        padding: 25px 20px;
+    }
+
+    .timing-card {
+        padding: 10px 18px;
+    }
+
+    .timing-row {
+        font-size: 13px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 375px) {
+
+    .hero-title {
+        font-size: 55px;
+    }
+
+    .hero-label {
+        letter-spacing: 1px;
+    }
+
+    .home-heading {
+        font-size: 40px;
+    }
+
+    .fitness-strip {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-section .btn,
+    .facility-tile,
+    .goal-card,
+    .membership-card,
+    .home-cta .btn {
+        transition: none;
+    }
+
+    .hero-section .btn:hover,
+    .facility-tile:hover,
+    .membership-card:hover,
+    .home-cta .btn:hover {
+        transform: none;
+    }
+
+}

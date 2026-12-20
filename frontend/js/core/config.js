@@ -76,18 +76,17 @@ const PAGE_BANNERS = {
 
     },
 
-    "membership.html": {
+   "membership.html": {
 
-        label: "INVEST IN YOURSELF",
+    label: "INVEST IN YOURSELF",
 
-        title: "Membership Plans",
+    title: "Membership Plans",
 
-        description:
-            "Choose a membership that fits your lifestyle and fitness goals.",
+    description: "Choose a membership that fits your lifestyle and fitness goals.",
 
-        image: "assets/images/banners/membership.png"
+    image: "assets/images/banners/membership.png"
 
-    },
+},
 
     "contact.html": {
 

@@ -1186,3 +1186,41 @@ body:has(.team-intro-section) .page-banner-row {
     object-fit: contain;
     border-radius: 12px;
 }
+
+/* ================= TEAM BANNER IMAGE FIX ================= */
+
+#pageBanner {
+    background-position: center top !important;
+    background-size: cover !important;
+    background-repeat: no-repeat;
+}
+
+#pageBanner .page-banner-row {
+    min-height: 500px;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 991px) {
+
+    #pageBanner .page-banner-row {
+        min-height: 400px;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 767px) {
+
+    #pageBanner {
+        background-position: center top !important;
+    }
+
+    #pageBanner .page-banner-row {
+        min-height: 350px;
+    }
+
+}

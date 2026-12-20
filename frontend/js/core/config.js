@@ -40,7 +40,7 @@ const BRAND = {
 
         whatsapp: "https://wa.me/918879904100",
 
-        google: "https://maps.app.goo.gl/ex45765fp8mvQbCa6"
+        google: "https://maps.app.goo.gl/ymqsLPibmoU8LHpe9"
 
     }
 

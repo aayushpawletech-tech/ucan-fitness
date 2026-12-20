@@ -67,7 +67,6 @@ const EQUIPMENT = [
         description: "A vibrating platform used during selected exercises."
     },
 
-
     // ================= STRENGTH EQUIPMENT =================
 
     {
@@ -278,7 +277,6 @@ const EQUIPMENT = [
         description: "Used for compatible strength training exercises."
     },
 
-
     // ================= FUNCTIONAL EQUIPMENT =================
 
     {
@@ -402,6 +400,14 @@ const EQUIPMENT_CATEGORIES = {
 };
 
 
+// ================= IMAGE DIRECTORY =================
+
+const EQUIPMENT_IMAGE_DIRECTORY = new URL(
+    "../assets/images/equipment/",
+    window.location.href
+);
+
+
 // ================= APPLICATION STATE =================
 
 let selectedCategory = "all";
@@ -418,6 +424,9 @@ function createEquipmentCard(equipment) {
 
     column.className = "col-xl-3 col-lg-4 col-md-6";
 
+
+    // ================= QUANTITY BADGE =================
+
     const quantityBadge =
 
         Number.isInteger(equipment.quantity) &&
@@ -429,6 +438,8 @@ function createEquipmentCard(equipment) {
 
             : "";
 
+
+    // ================= CARD HTML =================
 
     column.innerHTML = `
 
@@ -477,6 +488,7 @@ function createEquipmentCard(equipment) {
         ".equipment-placeholder"
     );
 
+
     if (equipment.image) {
 
         const image = document.createElement("img");
@@ -485,11 +497,14 @@ function createEquipmentCard(equipment) {
 
         image.alt = equipment.name;
 
-        image.loading = "lazy";
+        image.loading = "eager";
 
         image.decoding = "async";
 
         image.hidden = true;
+
+
+        // Image Successfully Loaded
 
         image.addEventListener("load", function () {
 
@@ -499,20 +514,37 @@ function createEquipmentCard(equipment) {
 
         });
 
+
+        // Image Loading Failed
+
         image.addEventListener("error", function () {
+
+            console.error(
+                "Equipment image failed:",
+                image.src
+            );
 
             image.remove();
 
+            placeholder.classList.remove("d-none");
+
         });
+
+
+        // Add Image to Card
 
         wrapper.prepend(image);
 
+
+        // Set Image URL
+
         image.src = new URL(
-            `assets/images/equipment/${equipment.image}`,
-            ROOT_URL
+            equipment.image,
+            EQUIPMENT_IMAGE_DIRECTORY
         ).href;
 
     }
+
 
     return column;
 
@@ -560,18 +592,29 @@ function renderEquipment() {
         "clearSearch"
     );
 
-    if (!grid || !searchInput ||
-        !equipmentCount || !noResults) {
+
+    // Check Required Elements
+
+    if (
+        !grid ||
+        !searchInput ||
+        !equipmentCount ||
+        !noResults
+    ) {
 
         return;
 
     }
 
 
+    // Get Search Value
+
     const searchValue = normalizeSearch(
         searchInput.value
     );
 
+
+    // Filter Equipment
 
     const filteredEquipment = EQUIPMENT.filter(
 
@@ -597,7 +640,9 @@ function renderEquipment() {
 
                 .split(" ")
 
-                .every(word => searchableText.includes(word));
+                .every(
+                    word => searchableText.includes(word)
+                );
 
 
             return matchesCategory && matchesSearch;
@@ -620,7 +665,7 @@ function renderEquipment() {
         `${EQUIPMENT.length} equipment types`;
 
 
-    // Clear Button State
+    // Clear Search Button State
 
     if (clearSearch) {
 
@@ -630,7 +675,7 @@ function renderEquipment() {
     }
 
 
-    // Handle Empty Search Results
+    // Handle Empty Results
 
     if (filteredEquipment.length === 0) {
 
@@ -640,12 +685,14 @@ function renderEquipment() {
 
     }
 
+
     noResults.classList.add("d-none");
 
 
     // Render Equipment Cards
 
     const fragment = document.createDocumentFragment();
+
 
     filteredEquipment.forEach(equipment => {
 
@@ -655,12 +702,13 @@ function renderEquipment() {
 
     });
 
+
     grid.appendChild(fragment);
 
 }
 
 
-// ================= CATEGORY FILTERS =================
+// ================= UPDATE CATEGORY BUTTONS =================
 
 function updateCategoryButtons() {
 
@@ -672,10 +720,12 @@ function updateCategoryButtons() {
 
                 button.dataset.category === selectedCategory;
 
+
             button.classList.toggle(
                 "active",
                 isActive
             );
+
 
             button.setAttribute(
                 "aria-pressed",
@@ -687,13 +737,17 @@ function updateCategoryButtons() {
 }
 
 
+// ================= INITIALIZE CATEGORY FILTERS =================
+
 function initializeEquipmentFilters() {
 
     const filterContainer = document.getElementById(
         "equipmentFilters"
     );
 
+
     if (!filterContainer) return;
+
 
     filterContainer.addEventListener(
 
@@ -705,9 +759,12 @@ function initializeEquipmentFilters() {
                 "[data-category]"
             );
 
+
             if (!button) return;
 
+
             const category = button.dataset.category;
+
 
             if (
 
@@ -724,7 +781,9 @@ function initializeEquipmentFilters() {
 
             }
 
+
             selectedCategory = category;
+
 
             updateCategoryButtons();
 
@@ -749,14 +808,18 @@ function initializeEquipmentSearch() {
         "clearSearch"
     );
 
+
     if (!searchInput) return;
 
 
     // Live Search
 
     searchInput.addEventListener(
+
         "input",
+
         renderEquipment
+
     );
 
 
@@ -814,6 +877,7 @@ function initializeResetFilters() {
         "equipmentSearch"
     );
 
+
     resetButton?.addEventListener(
 
         "click",
@@ -822,11 +886,13 @@ function initializeResetFilters() {
 
             selectedCategory = "all";
 
+
             if (searchInput) {
 
                 searchInput.value = "";
 
             }
+
 
             updateCategoryButtons();
 

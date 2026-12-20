@@ -1175,3 +1175,14 @@ body:has(.team-intro-section) .page-banner-row {
     display: none;
 
 }
+
+/* ================= OWNER PHOTO ================= */
+
+.owner-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    border-radius: 12px;
+}

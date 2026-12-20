@@ -1,3 +1,9 @@
+/* ==================================================
+   U-CAN FITNESS
+   FACILITIES PAGE
+================================================== */
+
+
 /* ================= SECTION HEADINGS ================= */
 
 .facility-heading {
@@ -20,15 +26,17 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
 
+    gap: 10px;
     padding: 12px 22px;
 
     color: var(--brand-dark);
+
     font-size: 14px;
     font-weight: 600;
 
     background: var(--brand-light);
+
     border: 1px solid #f1d5e1;
     border-radius: 6px;
 
@@ -58,9 +66,10 @@
 .service-card {
     position: relative;
 
-    padding: 32px 25px;
+    padding: 30px 22px;
 
     background: white;
+
     border: 1px solid #eeeeee;
     border-radius: 12px;
 
@@ -90,7 +99,9 @@
 .service-card:hover {
     transform: translateY(-7px);
     border-color: #e8b7cc;
-    box-shadow: 0 15px 35px rgba(194, 24, 91, 0.10);
+
+    box-shadow:
+        0 15px 35px rgba(194, 24, 91, 0.10);
 }
 
 .service-card:hover::before {
@@ -123,15 +134,20 @@
 }
 
 .service-card h3 {
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 700;
+
+    line-height: 1.4;
+
     margin-bottom: 12px;
 }
 
 .service-card p {
     font-size: 14px;
     line-height: 1.8;
+
     color: #666666;
+
     margin-bottom: 0;
 }
 
@@ -169,11 +185,13 @@
 .equipment-search:focus-within {
     outline: 2px solid var(--brand-accent);
     outline-offset: 2px;
+
     border-radius: 6px;
 }
 
 .equipment-search .btn {
     background: white;
+
     border-color: #e1cbd5;
     color: #666666;
 
@@ -183,6 +201,7 @@
 .equipment-search .btn:hover {
     background: var(--brand-accent);
     color: white;
+
     border-color: var(--brand-accent);
 }
 
@@ -226,7 +245,8 @@
     border-color: var(--brand-accent);
     color: white;
 
-    box-shadow: 0 5px 15px rgba(194, 24, 91, 0.20);
+    box-shadow:
+        0 5px 15px rgba(194, 24, 91, 0.20);
 }
 
 .equipment-filter:focus-visible {
@@ -266,9 +286,11 @@
 
 .equipment-card:hover {
     transform: translateY(-6px);
+
     border-color: var(--brand-accent);
 
-    box-shadow: 0 12px 30px rgba(194, 24, 91, 0.12);
+    box-shadow:
+        0 12px 30px rgba(194, 24, 91, 0.12);
 }
 
 
@@ -297,6 +319,10 @@
     padding: 15px;
 
     transition: transform 0.4s ease;
+}
+
+.equipment-image[hidden] {
+    display: none !important;
 }
 
 .equipment-card:hover .equipment-image {
@@ -352,8 +378,11 @@
 
 .equipment-quantity {
     position: absolute;
+
     top: 12px;
     right: 12px;
+
+    z-index: 2;
 
     padding: 6px 12px;
 
@@ -390,6 +419,7 @@
 .equipment-content p {
     font-size: 13px;
     line-height: 1.8;
+
     color: #666666;
 
     margin-bottom: 0;
@@ -415,59 +445,281 @@
 }
 
 
-/* ================= AMENITIES ================= */
+/* ==================================================
+   AMENITIES & WELLNESS
+================================================== */
+
+.amenities-section {
+    position: relative;
+
+    background: #ffffff;
+}
+
+.amenities-intro {
+    max-width: 680px;
+
+    margin: 20px auto 0;
+
+    color: #666666;
+
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ================= AMENITY CARDS ================= */
 
 .amenity-card {
+    position: relative;
+
     display: flex;
-    align-items: center;
-    gap: 22px;
+    flex-direction: column;
+    align-items: flex-start;
 
-    padding: 30px;
+    padding: 32px 25px;
 
-    background: white;
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #fff5f8
+    );
 
-    border: 1px solid #eeeeee;
-    border-radius: 12px;
+    border: 1px solid #f0dce5;
+    border-radius: 14px;
 
-    transition: all 0.3s ease;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.amenity-card::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 4px;
+
+    background: var(--brand-accent);
+
+    transition: width 0.3s ease;
 }
 
 .amenity-card:hover {
-    background: var(--brand-light);
-    border-color: #e8b7cc;
+    transform: translateY(-7px);
 
-    transform: translateY(-4px);
+    border-color: var(--brand-accent);
+
+    box-shadow:
+        0 15px 35px rgba(194, 24, 91, 0.12);
 }
 
+.amenity-card:hover::after {
+    width: 100%;
+}
+
+
+/* ================= AMENITY NUMBER ================= */
+
+.amenity-number {
+    position: absolute;
+
+    top: 15px;
+    right: 20px;
+
+    font-family: 'Barlow Condensed', sans-serif;
+
+    font-size: 65px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    color: rgba(194, 24, 91, 0.09);
+
+    pointer-events: none;
+}
+
+
+/* ================= AMENITY ICON ================= */
+
 .amenity-icon {
+    position: relative;
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
 
     flex-shrink: 0;
 
-    width: 70px;
-    height: 70px;
+    width: 75px;
+    height: 75px;
+
+    margin-bottom: 28px;
 
     background: var(--brand-accent);
     color: white;
 
-    font-size: 30px;
+    font-size: 34px;
 
-    border-radius: 12px;
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 20px rgba(194, 24, 91, 0.18);
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.amenity-card:hover .amenity-icon {
+    background: var(--brand-dark);
+
+    transform: scale(1.05);
+}
+
+
+/* ================= AMENITY CONTENT ================= */
+
+.amenity-label {
+    display: inline-block;
+
+    margin-bottom: 10px;
+
+    color: var(--brand-accent);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
 }
 
 .amenity-card h3 {
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 700;
 
-    margin-bottom: 8px;
+    line-height: 1.4;
+
+    color: var(--brand-dark);
+
+    margin-bottom: 12px;
 }
 
 .amenity-card p {
     color: #666666;
+
     font-size: 14px;
-    line-height: 1.7;
+    line-height: 1.8;
+
+    margin-bottom: 0;
+}
+
+
+/* ================= WELLNESS MESSAGE ================= */
+
+.wellness-message {
+    display: flex;
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        120deg,
+        #101010,
+        #29101c,
+        #650e34
+    );
+
+    color: white;
+
+    border-radius: 12px;
+    border-left: 5px solid var(--brand-accent);
+}
+
+.wellness-message-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 80px;
+    height: 80px;
+
+    color: #ff5c9d;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 50%;
+
+    font-size: 35px;
+}
+
+.wellness-message h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+.wellness-message p {
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 0;
+}
+
+
+/* ================= AMENITIES NOTE ================= */
+
+.amenities-note {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    gap: 10px;
+
+    max-width: 850px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 16px 20px;
+
+    background: var(--brand-light);
+
+    border: 1px solid #f1d5e1;
+    border-radius: 8px;
+}
+
+.amenities-note i {
+    color: var(--brand-accent);
+
+    font-size: 17px;
+}
+
+.amenities-note p {
+    color: #666666;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    margin-bottom: 0;
 }
 
 
@@ -488,19 +740,28 @@
 
 .facility-cta p {
     max-width: 650px;
+
     margin-left: auto;
     margin-right: auto;
 
     color: rgba(255, 255, 255, 0.80);
+
     font-size: 15px;
     line-height: 1.8;
 }
 
 .facility-cta .btn {
     min-height: 52px;
+
     padding: 14px 28px;
+
     font-weight: 600;
 }
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
 
 
 /* ================= TABLET ================= */
@@ -516,7 +777,7 @@
     }
 
     .amenity-card {
-        padding: 25px;
+        padding: 28px 24px;
     }
 
 }
@@ -536,7 +797,9 @@
 
     .facility-nav-link {
         padding: 10px 12px;
+
         font-size: 12px;
+
         gap: 6px;
     }
 
@@ -553,11 +816,13 @@
         height: 55px;
 
         font-size: 25px;
+
         margin-bottom: 18px;
     }
 
     .equipment-filter {
         padding: 10px 16px;
+
         font-size: 12px;
     }
 
@@ -569,19 +834,54 @@
         padding: 20px;
     }
 
+    .amenities-intro {
+        font-size: 14px;
+    }
+
     .amenity-card {
-        padding: 22px;
-        gap: 15px;
+        padding: 28px;
     }
 
     .amenity-icon {
-        width: 55px;
-        height: 55px;
-        font-size: 25px;
+        width: 65px;
+        height: 65px;
+
+        font-size: 28px;
+
+        margin-bottom: 22px;
     }
 
     .amenity-card h3 {
-        font-size: 17px;
+        font-size: 20px;
+    }
+
+    .amenity-number {
+        font-size: 55px;
+    }
+
+    .wellness-message {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 28px 22px;
+
+        gap: 18px;
+    }
+
+    .wellness-message-icon {
+        width: 65px;
+        height: 65px;
+
+        font-size: 28px;
+    }
+
+    .wellness-message p {
+        font-size: 13px;
+    }
+
+    .amenities-note {
+        padding: 14px;
     }
 
     .facility-cta .btn {
@@ -602,11 +902,13 @@
 
     .facility-nav-link {
         padding: 9px 10px;
+
         font-size: 11px;
     }
 
     .equipment-filter {
         padding: 9px 12px;
+
         font-size: 11px;
     }
 
@@ -625,14 +927,17 @@
     .equipment-filter,
     .equipment-card,
     .equipment-image,
-    .amenity-card {
+    .amenity-card,
+    .amenity-card::after,
+    .amenity-icon {
         transition: none !important;
     }
 
     .service-card:hover,
     .equipment-card:hover,
     .equipment-card:hover .equipment-image,
-    .amenity-card:hover {
+    .amenity-card:hover,
+    .amenity-card:hover .amenity-icon {
         transform: none;
     }
 

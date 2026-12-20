@@ -978,3 +978,169 @@
     }
 
 }
+
+/* ==================================================
+   FINAL HOMEPAGE TEAM PHOTO FIX
+================================================== */
+
+.about-visual {
+    position: relative;
+    display: block;
+
+    width: 100%;
+    height: auto;
+    min-height: 0;
+
+    padding: 0;
+    margin: 0;
+
+    background: #101010;
+    background-image: none;
+
+    border-radius: 12px;
+    border-bottom: 4px solid var(--brand-accent);
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ================= FULL TEAM PHOTO ================= */
+
+.about-visual .home-about-image {
+    position: static;
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+    object-position: center;
+
+    transform: none;
+    transition: none;
+}
+
+.about-visual:hover .home-about-image {
+    transform: none;
+}
+
+
+/* ================= REMOVE OLD OVERLAY ================= */
+
+.home-about-overlay,
+.about-visual::before,
+.about-visual::after {
+    display: none;
+}
+
+
+/* ================= PREMIUM PHOTO CAPTION ================= */
+
+.home-team-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+    padding: 22px 25px;
+
+    background: linear-gradient(
+        120deg,
+        #101010,
+        #30101e
+    );
+
+    color: #ffffff;
+
+    border-top: 3px solid var(--brand-accent);
+}
+
+.home-team-label {
+    display: block;
+
+    color: #ff5c9d;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 6px;
+}
+
+.home-team-caption h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 800;
+
+    margin: 0;
+}
+
+
+/* ================= ESTABLISHED YEAR ================= */
+
+.home-team-year {
+    flex-shrink: 0;
+
+    padding: 10px 16px;
+
+    background: var(--brand-accent);
+    border-radius: 6px;
+
+    text-align: center;
+}
+
+.home-team-year span {
+    display: block;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.home-team-year strong {
+    display: block;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 767px) {
+
+    .about-visual {
+        height: auto;
+        min-height: 0;
+        padding: 0;
+    }
+
+    .home-team-caption {
+        padding: 18px 15px;
+        gap: 10px;
+    }
+
+    .home-team-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .home-team-caption h3 {
+        font-size: 24px;
+    }
+
+    .home-team-year {
+        padding: 8px 12px;
+    }
+
+    .home-team-year strong {
+        font-size: 26px;
+    }
+
+}

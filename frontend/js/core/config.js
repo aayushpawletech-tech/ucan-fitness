@@ -1,27 +1,47 @@
 // ================= BRAND CONFIGURATION =================
 
+// ================= BRAND CONFIGURATION =================
+
 const BRAND = {
 
     name: "U-CAN FITNESS",
 
     tagline: "FITNESS FOR HER",
 
+    establishedYear: 2022,
+
+    // ================= CONTACT DETAILS =================
+
+    phone: "8879904100",
+
+    email: "mehrolpallavi@gmail.com",
+
+    address: "U-CAN FITNESS (only for ladies), 2nd Floor, landmark building, U Can fitness, near Vaishali Talkies, Badlapur, Maharashtra 421503",
+
+    // ================= GYM TIMINGS =================
+
     timings: {
+
         weekdays: "6 AM - 10 PM",
+
         sunday: "8 AM - 1 PM",
+
         holiday: "Last Sunday Closed"
+
     },
 
-    contact: {
-        phone: "",
-        email: "",
-        address: ""
-    },
+    // ================= SOCIAL MEDIA =================
 
     social: {
-    facebook: "https://www.facebook.com/share/1JmjBUsjSp/",
-    instagram: "https://www.instagram.com/ucan.fitness/",
-    google: "https://www.google.com/search?q=U-CAN+FITNESS+only+for+ladies"
+
+        facebook: "https://www.facebook.com/share/1JmjBUsjSp/",
+
+        instagram: "https://www.instagram.com/ucan.fitness/",
+
+        whatsapp: "https://wa.me/918879904100",
+
+        google: "https://maps.app.goo.gl/ex45765fp8mvQbCa6"
+
     }
 
 };
@@ -33,16 +53,15 @@ const PAGE_BANNERS = {
 
     "about.html": {
 
-        label: "OUR IDENTITY",
+    label: "EMPOWERING WOMEN SINCE 2022",
 
-        title: "About Us",
+    title: "About Us",
 
-        description:
-            "Her strength. Her confidence. Her space.",
+    description: "Her Strength. Her Confidence. Her Space.",
 
-        image: "assets/images/banners/about.png"
+    image: "assets/images/banners/about.png"
 
-    },
+},
 
     "facilities.html": {
 
@@ -85,16 +104,15 @@ const PAGE_BANNERS = {
 
     "trainers.html": {
 
-        label: "MEET OUR TEAM",
+    label: "THE PEOPLE BEHIND U-CAN",
 
-        title: "Our Trainers",
+    title: "Meet Our Team",
 
-        description:
-            "Guidance and support throughout your fitness journey.",
+    description: "One team. One purpose. Empowering women through fitness, strength and confidence.",
 
-        image: "assets/images/banners/trainers.png"
+    image: "assets/images/banners/trainers.webp"
 
-    },
+},
 
     "gallery.html": {
 

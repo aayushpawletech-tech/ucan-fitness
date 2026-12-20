@@ -124,6 +124,9 @@ function initializePageLinks() {
 
         });
 
+
+    // Facilities Dropdown Active State
+
     const facilitiesDropdown = document.querySelector(
         ".gym-navbar .dropdown-toggle"
     );
@@ -139,27 +142,37 @@ function initializePageLinks() {
 
 }
 
+
+// ================= HASH CHANGE =================
+
 window.addEventListener(
     "hashchange",
     initializePageLinks
 );
 
-// ================= SOCIAL MEDIA =================
 
 // ================= SOCIAL MEDIA =================
 
 function initializeSocialLinks() {
+
+    if (typeof BRAND === "undefined") {
+
+        console.warn("BRAND configuration is missing.");
+
+        return;
+
+    }
 
     document.querySelectorAll("[data-social]")
         .forEach(link => {
 
             const platform = link.dataset.social;
 
-            const url = BRAND.social[platform];
+            const url = BRAND.social?.[platform];
 
-            if (url && url.trim()) {
+            if (typeof url === "string" && url.trim()) {
 
-                link.href = url;
+                link.href = url.trim();
 
                 link.hidden = false;
 
@@ -171,9 +184,127 @@ function initializeSocialLinks() {
 
             } else {
 
+                link.removeAttribute("href");
+
                 link.hidden = true;
 
                 link.classList.add("d-none");
+
+            }
+
+        });
+
+}
+
+
+// ================= CONTACT INFORMATION =================
+
+function initializeContactInformation() {
+
+    if (typeof BRAND === "undefined") return;
+
+
+    // Phone Number
+
+    const phone = String(BRAND.phone || "").trim();
+
+    const phoneDigits = phone.replace(/\D/g, "");
+
+    const validPhone =
+        /^\d{10}$/.test(phoneDigits) ||
+        /^91\d{10}$/.test(phoneDigits);
+
+    const localPhone = validPhone
+        ? phoneDigits.slice(-10)
+        : "";
+
+    document.querySelectorAll('[data-contact="phone"]')
+        .forEach(element => {
+
+            if (validPhone) {
+
+                element.textContent = `+91 ${localPhone}`;
+
+                if (element.tagName === "A") {
+
+                    element.href = `tel:+91${localPhone}`;
+
+                }
+
+                element.hidden = false;
+
+                element.classList.remove("d-none");
+
+            } else {
+
+                element.removeAttribute("href");
+
+                element.hidden = true;
+
+                element.classList.add("d-none");
+
+            }
+
+        });
+
+
+    // Email Address
+
+    const email = String(BRAND.email || "").trim();
+
+    const validEmail =
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    document.querySelectorAll('[data-contact="email"]')
+        .forEach(element => {
+
+            if (validEmail) {
+
+                element.textContent = email;
+
+                if (element.tagName === "A") {
+
+                    element.href = `mailto:${email}`;
+
+                }
+
+                element.hidden = false;
+
+                element.classList.remove("d-none");
+
+            } else {
+
+                element.removeAttribute("href");
+
+                element.hidden = true;
+
+                element.classList.add("d-none");
+
+            }
+
+        });
+
+
+    // Gym Address
+
+    const address = String(BRAND.address || "").trim();
+
+    document.querySelectorAll('[data-contact="address"]')
+        .forEach(element => {
+
+            if (address) {
+
+                element.textContent = address;
+
+                element.hidden = false;
+
+                element.classList.remove("d-none");
+
+            } else {
+
+                element.hidden = true;
+
+                element.classList.add("d-none");
 
             }
 
@@ -200,7 +331,7 @@ function initializeBreadcrumb() {
 
         "membership.html": "Membership",
 
-        "trainers.html": "Expert Trainers",
+        "trainers.html": "Our Team",
 
         "programs.html": "Programs",
 
@@ -264,6 +395,17 @@ function initializePageBanner() {
     if (!banner) return;
 
 
+    // Check Banner Configuration
+
+    if (typeof PAGE_BANNERS === "undefined") {
+
+        banner.classList.add("d-none");
+
+        return;
+
+    }
+
+
     const page = PAGE_BANNERS[getCurrentPage()];
 
 
@@ -291,17 +433,25 @@ function initializePageBanner() {
     );
 
 
+    // Banner Label
+
     if (label) {
 
         label.textContent = page.label || "";
 
     }
 
+
+    // Banner Title
+
     if (title) {
 
         title.textContent = page.title || "";
 
     }
+
+
+    // Banner Description
 
     if (description) {
 
@@ -321,6 +471,9 @@ function initializePageBanner() {
         ).href;
 
         const image = new Image();
+
+
+        // Image Loaded Successfully
 
         image.onload = function () {
 
@@ -348,7 +501,15 @@ function initializePageBanner() {
 
         };
 
+
         image.src = imageURL;
+
+    } else {
+
+        banner.style.setProperty(
+            "--banner-image",
+            "none"
+        );
 
     }
 
@@ -372,9 +533,38 @@ function initializeCurrentYear() {
 }
 
 
+// ================= WHATSAPP CONTAINER =================
+
+function createWhatsAppContainer() {
+
+    if (document.getElementById("whatsapp")) {
+
+        return;
+
+    }
+
+    const whatsappContainer =
+        document.createElement("div");
+
+    whatsappContainer.id = "whatsapp";
+
+    document.body.appendChild(
+        whatsappContainer
+    );
+
+}
+
+
 // ================= INITIALIZE COMPONENTS =================
 
 async function initializeComponents() {
+
+    // Create WhatsApp Container Automatically
+
+    createWhatsAppContainer();
+
+
+    // Load All Reusable Components
 
     await Promise.all([
 
@@ -396,16 +586,25 @@ async function initializeComponents() {
         loadComponent(
             "page-banner",
             "components/page-banner.html"
+        ),
+
+        loadComponent(
+            "whatsapp",
+            "components/whatsapp.html"
         )
 
     ]);
 
+
+    // Initialize Component Functionality
 
     initializeAssets();
 
     initializePageLinks();
 
     initializeSocialLinks();
+
+    initializeContactInformation();
 
     initializeBreadcrumb();
 

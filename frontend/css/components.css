@@ -1,500 +1,357 @@
-.brand-logo {
-    font-size: 32px;
-    font-weight: 900;
-    line-height: 1;
-    letter-spacing: -2px;
-    color: var(--brand-dark);
-}
+/* ============================================================
+   U-CAN FITNESS | FITNESS FOR HER
+   FILE: components.css
 
-.brand-tagline {
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: 3px;
-    margin-top: 5px;
-}
+   01. Sticky Header
+   02. Topbar
+   03. Navbar
+   04. Dropdown Menu
+   05. Breadcrumb
+   06. Page Banner
+   07. Footer
+   08. Floating WhatsApp
+   09. Responsive Design
+   10. Accessibility
+============================================================ */
 
-.navbar .nav-link {
-    font-weight: 500;
-    color: var(--brand-dark);
-    transition: 0.2s;
-}
 
-.navbar .nav-link:hover,
-.navbar .nav-link.active {
-    color: var(--brand-accent);
-}
-
-.dropdown-item {
-    padding: 12px 20px;
-}
-
-.dropdown-item:hover {
-    background-color: var(--brand-light);
-    color: var(--brand-accent);
-}
-
-.footer-link {
-    color: #b8b8b8;
-    transition: 0.2s;
-}
-
-.footer-link:hover {
-    color: white;
-}
-
-.social-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border: 1px solid #555;
-    border-radius: 50%;
-    color: white;
-}
-
-.social-icon:hover {
-    background-color: var(--brand-accent);
-    color: white;
-}
-
-/* ================= STICKY NAVIGATION ================= */
+/* ============================================================
+   01. STICKY HEADER
+============================================================ */
 
 #navbar {
     position: sticky;
     top: 0;
+    width: 100%;
     z-index: 1030;
 }
 
 
-/* ================= PREMIUM TOP BAR ================= */
+/* ============================================================
+   02. TOPBAR
+============================================================ */
 
 .gym-topbar {
-    background: var(--brand-dark);
-    padding: 9px 0;
-    font-size: 12px;
-    font-weight: 500;
+    background: #101010;
+    color: #ffffff;
+    padding: 5px 0;
 }
 
-.gym-topbar i {
-    color: #ff5c9d;
+.topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.topbar-tagline {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.8px;
+
+/* Contact Information */
+
+.topbar-contacts {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.topbar-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
 }
 
 .gym-topbar a {
-    color: white;
-    font-size: 14px;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 500;
+    text-decoration: none;
     transition: color 0.25s ease;
 }
 
-.gym-topbar a i {
-    color: white;
+.gym-topbar a:hover {
+    color: #ff8ebc;
 }
 
-.gym-topbar a:hover i {
-    color: #ff5c9d;
+.topbar-contact i {
+    color: #ff8ebc;
+    font-size: 12px;
+}
+
+.topbar-contact a {
+    overflow-wrap: anywhere;
 }
 
 
-/* ================= MAIN NAVBAR ================= */
+/* Social Media */
+
+.topbar-socials,
+.topbar-social {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.gym-topbar [data-social] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.gym-topbar [data-social="whatsapp"]:hover {
+    color: #25d366;
+}
+
+
+/* ============================================================
+   03. MAIN NAVBAR
+============================================================ */
 
 .gym-navbar {
-    background-color: #ffffff;
-    min-height: 90px;
-    padding: 7px 0;
-    border-bottom: 3px solid var(--brand-accent);
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    width: 100%;
+    min-height: 65px;
+    padding: 5px 0;
+
+    background: #ffffff;
+
+    border-bottom: 2px solid var(--brand-accent, #c2185b);
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
 }
 
 
-/* ================= BRAND IDENTITY ================= */
+/* Brand Container */
 
-.gym-brand {
+.gym-navbar .navbar-brand,
+.gym-navbar .gym-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0;
+    margin: 0;
+
+    color: #101010;
+    text-decoration: none;
+}
+
+
+/* Logo */
+
+.gym-navbar .navbar-brand img,
+.gym-navbar .gym-brand img,
+.gym-navbar .gym-logo {
+    display: block;
+
+    width: 52px;
+    height: 52px;
+
+    max-width: 52px;
+    max-height: 52px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+/* Brand Text */
+
+.gym-brand-text,
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+}
+
+.gym-navbar .gym-brand-name,
+.gym-navbar .brand-name {
+    display: block;
+
+    color: #101010;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.gym-navbar .gym-brand-tagline,
+.gym-navbar .brand-tagline {
+    display: block;
+
+    color: var(--brand-accent, #c2185b);
+
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+
+/* Navigation Links */
+
+.gym-navbar .navbar-nav {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-right: 20px;
-    padding: 0;
-}
-
-.navbar-logo {
-    width: 76px;
-    height: 76px;
-    object-fit: contain;
-}
-
-.brand-identity {
-    display: flex;
-    flex-direction: column;
-}
-
-.brand-name {
-    color: var(--brand-dark);
-    font-size: 21px;
-    font-weight: 900;
-    letter-spacing: -0.7px;
-    line-height: 1.2;
-}
-
-.brand-name span {
-    color: var(--brand-accent);
-}
-
-.brand-tagline {
-    color: #666666;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-top: 5px;
-}
-
-
-/* ================= NAVIGATION LINKS ================= */
-
-.gym-navbar .navbar-nav {
-    gap: 8px;
 }
 
 .gym-navbar .nav-link {
     position: relative;
-    color: var(--brand-dark);
-    font-size: 16px;
-    font-weight: 600;
-    padding: 16px 12px !important;
+
+    padding: 10px 8px;
+
+    color: #333333;
+
+    font-size: 13px;
+    font-weight: 500;
+
     white-space: nowrap;
+
     transition: color 0.25s ease;
 }
 
 .gym-navbar .nav-link:hover,
 .gym-navbar .nav-link.active,
 .gym-navbar .nav-link.show {
-    color: var(--brand-accent);
+    color: var(--brand-accent, #c2185b);
 }
 
 
-/* ================= ANIMATED UNDERLINE ================= */
+/* Active Link Underline */
 
-.gym-navbar .nav-link::before {
+.gym-navbar .nav-link:not(.dropdown-toggle)::after {
     content: "";
+
     position: absolute;
-    bottom: 7px;
-    left: 12px;
-    width: 0;
-    height: 3px;
-    border-radius: 10px;
-    background-color: var(--brand-accent);
-    transition: width 0.3s ease;
-}
+    left: 8px;
+    right: 8px;
+    bottom: 3px;
 
-.gym-navbar .nav-link:hover::before,
-.gym-navbar .nav-link.active::before {
-    width: calc(100% - 24px);
-}
+    height: 2px;
 
+    background: var(--brand-accent, #c2185b);
 
-/* ================= DROPDOWN ================= */
-
-.gym-dropdown {
-    min-width: 250px;
-    padding: 10px;
-    border: 1px solid #f1d5e1;
-    border-top: 3px solid var(--brand-accent);
-    border-radius: 12px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
-}
-
-.gym-dropdown .dropdown-item {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 14px;
-    font-size: 14px;
-    font-weight: 500;
-    border-radius: 7px;
-    transition: background-color 0.2s ease;
-}
-
-.gym-dropdown .dropdown-item i {
-    font-size: 19px;
-    color: var(--brand-accent);
-}
-
-.gym-dropdown .dropdown-item:hover,
-.gym-dropdown .dropdown-item:focus,
-.gym-dropdown .dropdown-item.active {
-    background-color: var(--brand-light);
-    color: var(--brand-accent);
-}
-
-
-/* ================= JOIN NOW BUTTON ================= */
-
-.gym-join-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-
-    min-height: 50px;
-    padding: 12px 25px;
-
-    color: white;
-    font-size: 15px;
-    font-weight: 700;
-    white-space: nowrap;
-
-    background: linear-gradient(
-        135deg,
-        #c2185b,
-        #9c1248
-    );
-
-    border: 1px solid transparent;
-    border-radius: 7px;
-
-    box-shadow: 0 5px 18px rgba(194, 24, 91, 0.25);
-
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-.gym-join-btn:hover,
-.gym-join-btn:active,
-.gym-join-btn.active {
-    color: white;
-    background: var(--brand-accent-hover);
-}
-
-.gym-join-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(194, 24, 91, 0.35);
-}
-
-.gym-join-btn i {
-    font-size: 17px;
+    transform: scaleX(0);
     transition: transform 0.25s ease;
 }
 
-.gym-join-btn:hover i {
-    transform: translate(2px, -2px);
+.gym-navbar .nav-link:not(.dropdown-toggle):hover::after,
+.gym-navbar .nav-link:not(.dropdown-toggle).active::after {
+    transform: scaleX(1);
 }
 
 
-/* ================= MOBILE TOGGLER ================= */
+/* Mobile Toggle Button */
 
-.gym-toggler {
-    border: 1px solid #f1d5e1;
-    border-radius: 8px;
-    color: var(--brand-accent);
-    padding: 5px 10px;
+.gym-navbar .navbar-toggler {
+    padding: 5px 8px;
+
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+
+    font-size: 18px;
 }
 
-.gym-toggler i {
-    font-size: 30px;
-}
-
-
-/* ================= KEYBOARD ACCESSIBILITY ================= */
-
-.gym-navbar a:focus-visible,
-.gym-navbar button:focus-visible,
-.gym-topbar a:focus-visible {
-    outline: 3px solid #ff5c9d;
-    outline-offset: 3px;
+.gym-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.15);
 }
 
 
-/* ================= SMALL DESKTOP ================= */
+/* ============================================================
+   04. DROPDOWN MENU
+============================================================ */
 
-@media (min-width: 992px) and (max-width: 1199px) {
+.gym-navbar .dropdown-menu {
+    min-width: 210px;
 
-    .gym-navbar .navbar-nav {
-        gap: 0;
-    }
+    padding: 8px;
+    margin-top: 10px;
 
-    .gym-navbar .nav-link {
-        font-size: 14px;
-        padding: 14px 8px !important;
-    }
+    background: #ffffff;
 
-    .brand-name {
-        font-size: 17px;
-    }
+    border: 1px solid #eeeeee;
+    border-top: 3px solid var(--brand-accent, #c2185b);
+    border-radius: 6px;
 
-    .navbar-logo {
-        width: 62px;
-        height: 62px;
-    }
-
-    .gym-join-btn {
-        padding: 12px 18px;
-        gap: 10px;
-    }
-
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
+.gym-navbar .dropdown-item {
+    padding: 11px 14px;
 
-/* ================= TABLET & MOBILE ================= */
+    color: #333333;
 
-@media (max-width: 991px) {
-
-    .gym-navbar {
-        min-height: 76px;
-    }
-
-    .navbar-logo {
-        width: 62px;
-        height: 62px;
-    }
-
-    .brand-name {
-        font-size: 19px;
-    }
-
-    .brand-tagline {
-        font-size: 8px;
-        letter-spacing: 2px;
-    }
-
-    .gym-navbar .navbar-collapse {
-        max-height: 65vh;
-        overflow-y: auto;
-        padding: 15px 0;
-        margin-top: 10px;
-        border-top: 1px solid #eeeeee;
-    }
-
-    .gym-navbar .navbar-nav {
-        gap: 4px;
-    }
-
-    .gym-navbar .nav-link {
-        width: 100%;
-        text-align: left;
-        padding: 14px 16px !important;
-        border-radius: 7px;
-    }
-
-    .gym-navbar .nav-link:hover,
-    .gym-navbar .nav-link.active {
-        background-color: var(--brand-light);
-    }
-
-    .gym-navbar .nav-link::before {
-        display: none;
-    }
-
-    .gym-dropdown {
-        box-shadow: none;
-        margin-bottom: 10px;
-    }
-
-    .navbar-actions {
-        margin-top: 15px;
-    }
-
-    .gym-join-btn {
-        width: 100%;
-    }
-
-}
-
-
-/* ================= SMALL MOBILE ================= */
-
-@media (max-width: 375px) {
-
-    .navbar-logo {
-        width: 50px;
-        height: 50px;
-    }
-
-    .gym-brand {
-        gap: 7px;
-        margin-right: 5px;
-    }
-
-    .brand-name {
-        font-size: 16px;
-    }
-
-    .brand-tagline {
-        font-size: 7px;
-    }
-
-    .topbar-tagline {
-        font-size: 9px;
-        letter-spacing: 0.5px;
-    }
-
-}
-
-
-/* ================= REDUCED MOTION ================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .gym-navbar *,
-    .gym-topbar * {
-        transition: none !important;
-    }
-
-    .gym-join-btn:hover,
-    .gym-join-btn:hover i {
-        transform: none;
-    }
-
-}
-
-.top-bar {
     font-size: 12px;
+    font-weight: 500;
+
+    border-radius: 4px;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
 }
 
-.top-bar .small {
-    font-size: 12px;
+.gym-navbar .dropdown-item:hover,
+.gym-navbar .dropdown-item.active,
+.gym-navbar .dropdown-item:active {
+    background: var(--brand-light, #fff5f8);
+    color: var(--brand-accent, #c2185b);
 }
 
-/* ================= BREADCRUMB ================= */
 
+/* ============================================================
+   05. BREADCRUMB
+============================================================ */
+
+#breadcrumb {
+    background: var(--brand-light, #fff5f8);
+    border-bottom: 1px solid #f0dce5;
+}
+
+.breadcrumb-section,
 .breadcrumb-wrapper {
-    background-color: var(--brand-light);
-    border-bottom: 1px solid #f1d5e1;
     padding: 12px 0;
 }
 
-.breadcrumb {
-    font-size: 13px;
+#breadcrumb .breadcrumb {
+    --bs-breadcrumb-divider: "\203A";
+
+    margin-bottom: 0;
+    padding: 12px 0;
+
+    font-size: 12px;
     font-weight: 500;
-    align-items: center;
 }
 
-.breadcrumb-item a {
-    color: var(--brand-dark);
-    transition: color 0.2s ease;
+#breadcrumb .breadcrumb-item a {
+    color: #666666;
+    text-decoration: none;
 }
 
-.breadcrumb-item a:hover {
-    color: var(--brand-accent);
+#breadcrumb .breadcrumb-item a:hover {
+    color: var(--brand-accent, #c2185b);
 }
 
-.breadcrumb-item.active {
-    color: var(--brand-accent);
+#breadcrumb .breadcrumb-item.active {
+    color: var(--brand-accent, #c2185b);
+    font-weight: 600;
 }
 
-.breadcrumb-item + .breadcrumb-item::before {
-    content: "\203A";
+#breadcrumb .breadcrumb-item + .breadcrumb-item::before {
     color: #999999;
 }
 
-/* ================= COMMON PAGE HERO ================= */
+
+/* ============================================================
+   06. SHARED PAGE BANNER
+============================================================ */
 
 .page-banner {
+    --banner-image: none;
+
     position: relative;
 
     background-color: #101010;
@@ -502,64 +359,650 @@
     background-image:
         linear-gradient(
             90deg,
-            rgba(0, 0, 0, 0.90) 0%,
-            rgba(0, 0, 0, 0.50) 50%,
-            rgba(0, 0, 0, 0.08) 100%
+            rgba(0, 0, 0, 0.90),
+            rgba(0, 0, 0, 0.50),
+            rgba(0, 0, 0, 0.08)
         ),
-        var(--banner-image, none);
+        var(--banner-image);
 
     background-size: cover;
-    background-position: center;
+    background-position: center 25%;
     background-repeat: no-repeat;
 
-    border-bottom: 4px solid var(--brand-accent);
+    color: #ffffff;
+
+    border-bottom: 4px solid var(--brand-accent, #c2185b);
+
+    overflow: hidden;
 }
 
 .page-banner-row {
     min-height: 380px;
     padding: 45px 0;
+    align-items: center;
 }
 
-.page-banner-label {
+
+/* Banner Label */
+
+.page-banner-label,
+#bannerLabel {
     display: inline-block;
 
-    color: #ff5c9d;
+    margin-bottom: 15px;
+
+    color: #ff8ebc;
 
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 4px;
-}
-
-.page-banner-title {
-    font-family: 'Barlow Condensed', sans-serif;
-
-    font-size: clamp(48px, 6vw, 90px);
-    font-weight: 800;
-    line-height: 1;
 
     text-transform: uppercase;
 }
 
-.page-banner-description {
-    max-width: 550px;
 
-    font-size: 17px;
+/* Banner Title */
+
+.page-banner-title,
+#bannerTitle {
+    color: #ffffff;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 800;
+    line-height: 1.05;
+
+    text-transform: uppercase;
+
+    margin-bottom: 18px;
+}
+
+
+/* Banner Description */
+
+.page-banner-description,
+#bannerDescription {
+    max-width: 600px;
+
+    color: #eeeeee;
+
+    font-size: 16px;
     line-height: 1.8;
 
-    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 0;
 }
+
+
+/* ============================================================
+   07. FOOTER
+============================================================ */
+
+.ucan-footer {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    background: #101010;
+    color: #ffffff;
+
+    border-top: 3px solid var(--brand-accent, #c2185b);
+
+    font-size: 14px;
+}
+
+.ucan-footer *,
+.ucan-footer *::before,
+.ucan-footer *::after {
+    box-sizing: border-box;
+}
+
+
+/* Footer Grid */
+
+.ucan-footer-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.4fr)
+        minmax(0, 0.8fr)
+        minmax(0, 1fr)
+        minmax(0, 1.2fr);
+
+    align-items: start;
+
+    gap: 30px;
+    padding: 45px 0 35px;
+}
+
+.ucan-footer-grid > div {
+    min-width: 0;
+}
+
+
+/* Footer Brand */
+
+.ucan-footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.ucan-footer-brand:hover {
+    color: #ffffff;
+}
+
+.ucan-footer-logo {
+    display: block;
+
+    width: 70px;
+    height: 70px;
+
+    flex-shrink: 0;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.ucan-footer-brand h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+
+    margin: 0 0 6px;
+}
+
+.ucan-footer-brand span {
+    display: block;
+
+    color: #ff8ebc;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.ucan-footer-description {
+    max-width: 340px;
+
+    margin: 20px 0;
+
+    color: #b5b5b5;
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* Footer Social Media */
+
+.ucan-footer-social-title {
+    margin: 22px 0 12px;
+
+    color: #ffffff;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.ucan-footer-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.ucan-footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: #1b1b1b;
+    color: #ffffff;
+
+    border: 1px solid #383838;
+    border-radius: 50%;
+
+    font-size: 15px;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.ucan-footer-socials a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.ucan-footer-socials [data-social="facebook"]:hover {
+    background: #1877f2;
+    border-color: #1877f2;
+}
+
+.ucan-footer-socials [data-social="instagram"]:hover {
+    background: #c2185b;
+    border-color: #c2185b;
+}
+
+.ucan-footer-socials [data-social="whatsapp"]:hover {
+    background: #128c4a;
+    border-color: #128c4a;
+}
+
+.ucan-footer-socials [data-social="google"]:hover {
+    background: #4285f4;
+    border-color: #4285f4;
+}
+
+
+/* Footer Headings */
+
+.ucan-footer-heading {
+    position: relative;
+
+    margin: 0 0 24px;
+    padding-bottom: 12px;
+
+    color: #ffffff;
+
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.ucan-footer-heading::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 32px;
+    height: 3px;
+
+    background: var(--brand-accent, #c2185b);
+
+    border-radius: 3px;
+}
+
+
+/* Quick Links */
+
+.ucan-footer-links {
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+.ucan-footer-links li {
+    margin: 0 0 14px;
+    padding: 0;
+}
+
+.ucan-footer-links a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #b5b5b5;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.ucan-footer-links i {
+    flex-shrink: 0;
+
+    color: #ff8ebc;
+    font-size: 10px;
+}
+
+.ucan-footer-links a:hover {
+    color: #ff8ebc;
+}
+
+
+/* Gym Timings & Contact Information */
+
+.ucan-footer-info {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.ucan-footer-info > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    background: rgba(194, 24, 91, 0.12);
+    color: #ff8ebc;
+
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+.ucan-footer-info > div {
+    min-width: 0;
+}
+
+.ucan-footer-info strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.ucan-footer-info p,
+.ucan-footer-info a {
+    display: block;
+
+    margin: 0;
+
+    color: #b5b5b5;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.ucan-footer-info a:hover {
+    color: #ff8ebc;
+}
+
+
+/* Holiday Badge */
+
+.ucan-footer-holiday {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+    padding: 8px 10px;
+
+    background: rgba(194, 24, 91, 0.12);
+    color: #ff8ebc;
+
+    border: 1px solid rgba(194, 24, 91, 0.3);
+    border-radius: 5px;
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* Motivational Strip */
+
+.ucan-footer-motivation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 18px 20px;
+    margin-bottom: 25px;
+
+    background: linear-gradient(
+        90deg,
+        #201019,
+        #381326,
+        #201019
+    );
+
+    color: #ff8ebc;
+
+    border: 1px solid #542139;
+    border-radius: 6px;
+
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+.ucan-footer-motivation i {
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+
+/* Copyright */
+
+.ucan-footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+    padding: 20px 0;
+
+    border-top: 1px solid #303030;
+}
+
+.ucan-footer-bottom p {
+    margin: 0;
+
+    color: #999999;
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.ucan-footer-tagline {
+    color: #ff8ebc;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+/* ============================================================
+   08. FLOATING WHATSAPP
+============================================================ */
+
+.floating-whatsapp {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    background: #25d366;
+    color: #ffffff;
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    font-size: 30px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+    z-index: 1025;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+.floating-whatsapp:hover {
+    background: #128c4a;
+    color: #ffffff;
+
+    transform: translateY(-4px);
+}
+
+
+/* WhatsApp Tooltip */
+
+.whatsapp-tooltip {
+    position: absolute;
+
+    right: 75px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    padding: 10px 16px;
+
+    background: #101010;
+    color: #ffffff;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition: opacity 0.25s ease;
+}
+
+.floating-whatsapp:hover .whatsapp-tooltip,
+.floating-whatsapp:focus-visible .whatsapp-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ============================================================
+   09. RESPONSIVE DESIGN
+============================================================ */
 
 
 /* ================= TABLET ================= */
 
 @media (max-width: 991px) {
 
+    /* Navbar */
+
+    .gym-navbar {
+        min-height: 58px;
+        padding: 5px 0;
+    }
+
+    .gym-navbar .navbar-brand img,
+    .gym-navbar .gym-brand img,
+    .gym-navbar .gym-logo {
+        width: 46px;
+        height: 46px;
+
+        max-width: 46px;
+        max-height: 46px;
+    }
+
+    .gym-navbar .gym-brand-name,
+    .gym-navbar .brand-name {
+        font-size: 20px;
+    }
+
+    .gym-navbar .gym-brand-tagline,
+    .gym-navbar .brand-tagline {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+    .gym-navbar .navbar-collapse {
+        max-height: 65vh;
+        overflow-y: auto;
+        padding-top: 10px;
+    }
+
+    .gym-navbar .navbar-nav {
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .gym-navbar .nav-link {
+        width: 100%;
+
+        padding: 12px 8px;
+
+        text-align: left;
+
+        border-bottom: 1px solid #f2f2f2;
+    }
+
+    .gym-navbar .nav-link:not(.dropdown-toggle)::after {
+        display: none;
+    }
+
+    .gym-navbar .dropdown-menu {
+        margin: 5px 0 10px;
+
+        box-shadow: none;
+        border-top: 1px solid #eeeeee;
+    }
+
+
+    /* Page Banner */
+
     .page-banner-row {
         min-height: 320px;
     }
 
-    .page-banner {
-        background-position: 65% center;
+
+    /* Footer */
+
+    .ucan-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 35px;
+        padding: 40px 0;
     }
 
 }
@@ -569,34 +1012,247 @@
 
 @media (max-width: 767px) {
 
+    /* Page Banner */
+
+    .page-banner {
+        background-position: 75% center;
+    }
+
     .page-banner-row {
         min-height: 280px;
         padding: 35px 0;
     }
 
-    .page-banner {
-        background-position: 70% center;
-
-        background-image:
-            linear-gradient(
-                90deg,
-                rgba(0, 0, 0, 0.85),
-                rgba(0, 0, 0, 0.40)
-            ),
-            var(--banner-image, none);
+    .page-banner-title,
+    #bannerTitle {
+        font-size: 44px;
     }
 
-    .page-banner-title {
-        font-size: 48px;
-    }
-
-    .page-banner-label {
+    .page-banner-label,
+    #bannerLabel {
         font-size: 10px;
         letter-spacing: 2px;
     }
 
-    .page-banner-description {
-        font-size: 14px;
+    .page-banner-description,
+    #bannerDescription {
+        font-size: 13px;
+    }
+
+
+    /* Floating WhatsApp */
+
+    .floating-whatsapp {
+        width: 52px;
+        height: 52px;
+
+        right: 15px;
+        bottom: 15px;
+
+        font-size: 26px;
+    }
+
+    .whatsapp-tooltip {
+        display: none;
     }
 
 }
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 575px) {
+
+    /* Topbar */
+
+    .gym-topbar {
+        padding: 6px 0;
+    }
+
+    .topbar-inner {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .topbar-contacts {
+        justify-content: center;
+        gap: 6px 12px;
+    }
+
+    .topbar-contact {
+        gap: 5px;
+    }
+
+    .gym-topbar a {
+        font-size: 9px;
+    }
+
+    .topbar-contact i {
+        font-size: 10px;
+    }
+
+    .topbar-socials,
+    .topbar-social {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .gym-topbar [data-social] {
+        font-size: 12px;
+    }
+
+
+    /* Breadcrumb */
+
+    #breadcrumb .breadcrumb {
+        font-size: 11px;
+        padding: 10px 0;
+    }
+
+
+    /* Footer */
+
+    .ucan-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 30px 15px;
+        padding: 35px 0;
+    }
+
+    .ucan-footer-brand-section {
+        grid-column: 1 / -1;
+    }
+
+    .ucan-footer-column:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .ucan-footer-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .ucan-footer-brand h2 {
+        font-size: 26px;
+    }
+
+    .ucan-footer-heading {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .ucan-footer-info {
+        gap: 8px;
+    }
+
+    .ucan-footer-info > i {
+        width: 28px;
+        height: 28px;
+
+        font-size: 12px;
+    }
+
+    .ucan-footer-info strong,
+    .ucan-footer-info a,
+    .ucan-footer-info p {
+        font-size: 12px;
+    }
+
+    .ucan-footer-holiday {
+        font-size: 10px;
+    }
+
+    .ucan-footer-motivation {
+        padding: 15px 12px;
+
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .ucan-footer-bottom {
+        flex-direction: column;
+        justify-content: center;
+
+        text-align: center;
+
+        padding-bottom: 70px;
+    }
+
+}
+
+
+/* ================= EXTRA SMALL MOBILE ================= */
+
+@media (max-width: 360px) {
+
+    .ucan-footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .gym-navbar .gym-brand-name,
+    .gym-navbar .brand-name {
+        font-size: 18px;
+    }
+
+    .page-banner-title,
+    #bannerTitle {
+        font-size: 38px;
+    }
+
+}
+
+
+/* ============================================================
+   10. ACCESSIBILITY & VISIBILITY
+============================================================ */
+
+
+/* Hidden Elements */
+
+#navbar [hidden],
+.ucan-footer [hidden],
+.floating-whatsapp[hidden],
+.floating-whatsapp.d-none {
+    display: none !important;
+}
+
+
+/* Keyboard Focus */
+
+.gym-navbar a:focus-visible,
+.gym-navbar button:focus-visible,
+.gym-topbar a:focus-visible,
+.ucan-footer a:focus-visible {
+    outline: 2px solid #ff8ebc;
+    outline-offset: 3px;
+}
+
+.floating-whatsapp:focus-visible {
+    outline: 3px solid #128c4a;
+    outline-offset: 4px;
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gym-navbar *,
+    .gym-topbar *,
+    .ucan-footer *,
+    .floating-whatsapp,
+    .whatsapp-tooltip {
+        transition: none;
+    }
+
+    .ucan-footer-socials a:hover,
+    .floating-whatsapp:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ============================================================
+   END OF COMPONENTS.CSS
+============================================================ */

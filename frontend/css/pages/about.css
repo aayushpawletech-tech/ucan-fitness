@@ -1,54 +1,261 @@
-/* ================= ABOUT BRAND LOGO ================= */
+/* ==================================================
+   U-CAN FITNESS
+   ABOUT US PAGE
+================================================== */
 
-.about-brand-logo {
-    width: 320px;
+
+/* ================= COMMON TYPOGRAPHY ================= */
+
+.about-heading {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.5px;
+    margin-bottom: 22px;
+}
+
+.about-lead {
+    color: var(--brand-accent);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.about-section-description {
+    max-width: 650px;
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ================= ESTABLISHMENT STRIP ================= */
+
+.about-identity-strip {
+    background: var(--brand-accent);
+    color: #ffffff;
+    padding: 22px 0;
+}
+
+.identity-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.identity-item i {
+    font-size: 24px;
+}
+
+.identity-item span {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* ================= OUR STORY ================= */
+
+.about-story-section {
+    background: #ffffff;
+}
+
+.about-story-visual {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 490px;
+    padding: 45px 30px;
+
+    background: linear-gradient(
+        145deg,
+        #101010,
+        #262026
+    );
+
+    border-radius: 12px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.about-story-visual::before {
+    content: "";
+
+    position: absolute;
+    top: -100px;
+    right: -100px;
+
+    width: 300px;
+    height: 300px;
+
+    background: rgba(194, 24, 91, 0.15);
+    border-radius: 50%;
+
+    z-index: -1;
+}
+
+.about-story-visual::after {
+    content: "";
+
+    position: absolute;
+    bottom: -130px;
+    left: -130px;
+
+    width: 350px;
+    height: 350px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+
+    z-index: -1;
+}
+
+.about-story-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 250px;
+    height: 250px;
     max-width: 100%;
-    height: auto;
+
+    padding: 22px;
+
+    background: #ffffff;
+    border-radius: 50%;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+.about-story-logo img {
+    width: 100%;
+    height: 100%;
     object-fit: contain;
 }
 
 
-/* ================= BRAND VALUE CARDS ================= */
+/* ================= ESTABLISHED BADGE ================= */
 
-.value-card {
-    border-radius: 12px;
+.about-established-badge {
+    position: absolute;
+    top: 22px;
+    right: 22px;
 
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 12px 18px;
+
+    background: var(--brand-accent);
+    color: #ffffff;
+
+    border-radius: 6px;
 }
 
-.value-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(194, 24, 91, 0.12) !important;
+.about-established-badge span {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
 }
 
-.value-icon {
-    font-size: 42px;
-    color: var(--brand-accent);
-}
-
-
-/* ================= FEATURE CARDS ================= */
-
-.feature-card {
-    background-color: var(--brand-white);
-
-    transition:
-        border-color 0.3s ease,
-        background-color 0.3s ease;
-}
-
-.feature-card:hover {
-    border-color: var(--brand-accent) !important;
-    background-color: var(--brand-light);
+.about-established-badge strong {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.1;
 }
 
 
-/* ================= TRAINER CARD ================= */
+/* ================= STORY CAPTION ================= */
 
-.trainer-card {
-    border-radius: 15px;
+.about-story-caption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 5px;
+    margin-top: 35px;
+
+    text-align: center;
+}
+
+.about-story-caption span {
+    color: #ffffff;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-story-caption span:last-child {
+    color: #ff8ebc;
+}
+
+
+/* ================= STORY CONTENT ================= */
+
+.about-story-content p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 18px;
+}
+
+
+/* ================= OUR PURPOSE ================= */
+
+.about-purpose-section {
+    position: relative;
+
+    background: var(--brand-light);
+
+    border-top: 1px solid #f3dbe5;
+    border-bottom: 1px solid #f3dbe5;
+}
+
+.about-purpose-section .about-heading {
+    font-size: clamp(42px, 6vw, 80px);
+}
+
+.about-purpose-description {
+    max-width: 800px;
+
+    color: #555555;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    margin-bottom: 0;
+}
+
+
+/* ================= VISION & MISSION ================= */
+
+.about-direction-section {
+    background: #ffffff;
+}
+
+.about-direction-card {
+    position: relative;
+
+    height: 100%;
+    padding: 40px;
+
+    background: #ffffff;
+
+    border: 1px solid #e9e9e9;
+    border-top: 4px solid var(--brand-accent);
+    border-radius: 10px;
+
     overflow: hidden;
 
     transition:
@@ -56,52 +263,946 @@
         box-shadow 0.3s ease;
 }
 
-.trainer-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(194, 24, 91, 0.12) !important;
+.about-direction-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
 }
 
+.direction-number {
+    position: absolute;
+    top: 15px;
+    right: 25px;
 
-/* ================= TRAINER AVATAR ================= */
+    color: rgba(194, 24, 91, 0.07);
 
-.trainer-avatar {
-    width: 120px;
-    height: 120px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 100px;
+    font-weight: 800;
+    line-height: 1;
+
+    pointer-events: none;
+}
+
+.direction-icon {
+    position: relative;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    border-radius: 50%;
-    background-color: var(--brand-light);
-    border: 2px solid var(--brand-accent);
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 25px;
+
+    background: var(--brand-light);
+    color: var(--brand-accent);
+
+    border-radius: 10px;
+
+    font-size: 29px;
 }
 
-.trainer-avatar i {
-    font-size: 55px;
+.about-direction-card h3 {
+    position: relative;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+
+    margin-bottom: 18px;
+}
+
+.about-direction-card p {
+    position: relative;
+
+    color: #666666;
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ================= FITNESS SERVICES ================= */
+
+.about-services-section {
+    background: var(--brand-light);
+}
+
+.about-service-card {
+    position: relative;
+
+    height: 100%;
+    min-height: 230px;
+
+    padding: 30px;
+
+    background: #ffffff;
+
+    border: 1px solid #efdce4;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.about-service-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 4px;
+
+    background: var(--brand-accent);
+
+    transition: width 0.3s ease;
+}
+
+.about-service-card:hover {
+    transform: translateY(-6px);
+
+    border-color: var(--brand-accent);
+
+    box-shadow: 0 12px 30px rgba(194, 24, 91, 0.09);
+}
+
+.about-service-card:hover::before {
+    width: 100%;
+}
+
+.about-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    margin-bottom: 22px;
+
+    background: var(--brand-light);
     color: var(--brand-accent);
+
+    border-radius: 10px;
+
+    font-size: 27px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.about-service-card:hover .about-service-icon {
+    background: var(--brand-accent);
+    color: #ffffff;
+}
+
+.about-service-card h3 {
+    color: #171717;
+
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    margin-bottom: 12px;
+}
+
+.about-service-card p {
+    color: #666666;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 0;
+}
+
+
+/* ================= WHY CHOOSE US ================= */
+
+.about-benefits-section {
+    background: #ffffff;
+}
+
+.about-benefit-card {
+    height: 100%;
+
+    padding: 32px 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+
+    text-align: center;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.about-benefit-card > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 70px;
+    height: 70px;
+
+    margin-bottom: 20px;
+
+    background: var(--brand-light);
+    color: var(--brand-accent);
+
+    border-radius: 50%;
+
+    font-size: 30px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.about-benefit-card h3 {
+    color: #171717;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    margin-bottom: 12px;
+}
+
+.about-benefit-card p {
+    color: #666666;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 0;
+}
+
+.about-benefit-card:hover {
+    background: var(--brand-light);
+    border-color: var(--brand-accent);
+
+    transform: translateY(-5px);
+}
+
+.about-benefit-card:hover > i {
+    background: var(--brand-accent);
+    color: #ffffff;
+}
+
+
+/* ================= OUR PHILOSOPHY ================= */
+
+.about-philosophy-section {
+    position: relative;
+
+    background: radial-gradient(
+        ellipse at top,
+        #351326 0%,
+        #151015 45%,
+        #101010 80%
+    );
+
+    color: #ffffff;
+
+    overflow: hidden;
+}
+
+.about-philosophy-section .section-label {
+    color: #ff8ebc;
+}
+
+.philosophy-quote-icon {
+    color: #ff8ebc;
+
+    font-size: 65px;
+    line-height: 1;
+
+    margin: 20px 0;
+}
+
+.about-philosophy-section .about-heading {
+    color: #ffffff;
+
+    font-size: clamp(38px, 6vw, 78px);
+}
+
+.philosophy-highlight {
+    color: #ff5c9d;
+}
+
+.philosophy-description {
+    max-width: 750px;
+
+    color: #c5c5c5;
+
+    font-size: 15px;
+    line-height: 1.95;
+
+    margin: 25px auto;
+}
+
+
+/* ================= PHILOSOPHY VALUES ================= */
+
+.philosophy-values {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin: 35px 0;
+}
+
+.philosophy-values span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 12px 20px;
+
+    background: rgba(255, 255, 255, 0.04);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 142, 188, 0.25);
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.philosophy-values i {
+    color: #ff8ebc;
+
+    font-size: 16px;
+}
+
+
+/* ================= PHILOSOPHY STATEMENT ================= */
+
+.philosophy-statement {
+    margin: 35px 0;
+    padding: 30px 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.philosophy-statement p {
+    color: #ffffff;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 600;
+    line-height: 1.4;
+
+    margin-bottom: 8px;
+}
+
+.philosophy-statement p:last-child {
+    color: #ff8ebc;
+    margin-bottom: 0;
+}
+
+
+/* ================= BRAND CLOSING ================= */
+
+.about-closing-section {
+    background: linear-gradient(
+        180deg,
+        #ffffff,
+        var(--brand-light)
+    );
+}
+
+.about-closing-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 120px;
+    height: 120px;
+
+    margin: 0 auto 30px;
+    padding: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #f0dce5;
+    border-radius: 50%;
+}
+
+.about-closing-logo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.about-closing-message {
+    margin: 25px 0;
+}
+
+.about-closing-message p {
+    color: #555555;
+
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.8;
+
+    margin-bottom: 5px;
+}
+
+.about-closing-heading {
+    color: #101010;
+
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(60px, 10vw, 120px);
+    font-weight: 800;
+    line-height: 0.95;
+
+    margin: 30px 0;
+}
+
+.about-closing-heading span {
+    display: block;
+
+    color: var(--brand-accent);
+}
+
+.about-closing-divider {
+    width: 70px;
+    height: 4px;
+
+    background: var(--brand-accent);
+
+    margin: 30px auto 20px;
+}
+
+.about-closing-tagline {
+    color: var(--brand-accent);
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 5px;
+
+    margin-bottom: 0;
+}
+
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    .about-story-visual {
+        min-height: 430px;
+    }
+
+    .about-story-logo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about-direction-card {
+        padding: 30px;
+    }
+
+    .about-service-card {
+        padding: 25px;
+    }
+
+    .about-benefit-card {
+        padding: 28px 20px;
+    }
+
 }
 
 
 /* ================= MOBILE RESPONSIVE ================= */
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
 
-    .about-brand-logo {
-        width: 220px;
+    .about-heading {
+        font-size: 40px;
+        margin-bottom: 18px;
     }
 
-    .value-icon {
-        font-size: 36px;
+    .about-identity-strip {
+        padding: 18px 0;
     }
 
-    .trainer-avatar {
-        width: 100px;
-        height: 100px;
+    .identity-item {
+        gap: 10px;
     }
 
-    .trainer-avatar i {
-        font-size: 45px;
+    .identity-item i {
+        font-size: 20px;
+    }
+
+    .identity-item span {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .about-story-visual {
+        min-height: 380px;
+        padding: 65px 20px 30px;
+    }
+
+    .about-story-logo {
+        width: 185px;
+        height: 185px;
+
+        padding: 15px;
+    }
+
+    .about-established-badge {
+        top: 15px;
+        right: 15px;
+
+        padding: 8px 12px;
+    }
+
+    .about-established-badge span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .about-established-badge strong {
+        font-size: 28px;
+    }
+
+    .about-story-caption {
+        margin-top: 25px;
+    }
+
+    .about-story-caption span {
+        font-size: 22px;
+    }
+
+    .about-lead {
+        font-size: 16px;
+    }
+
+    .about-story-content p {
+        font-size: 13px;
+    }
+
+    .about-purpose-section .about-heading {
+        font-size: 46px;
+    }
+
+    .about-purpose-description {
+        font-size: 14px;
+    }
+
+    .about-direction-card {
+        padding: 25px;
+    }
+
+    .direction-number {
+        font-size: 80px;
+    }
+
+    .about-direction-card h3 {
+        font-size: 30px;
+    }
+
+    .about-service-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .about-benefit-card {
+        padding: 25px 20px;
+    }
+
+    .philosophy-description {
+        font-size: 13px;
+    }
+
+    .philosophy-values {
+        gap: 8px;
+    }
+
+    .philosophy-values span {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .philosophy-statement {
+        padding: 25px 10px;
+    }
+
+    .about-closing-heading {
+        font-size: 70px;
+    }
+
+    .about-closing-message p {
+        font-size: 14px;
+    }
+
+    .about-closing-tagline {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 375px) {
+
+    .about-heading {
+        font-size: 34px;
+    }
+
+    .about-purpose-section .about-heading {
+        font-size: 38px;
+    }
+
+    .about-closing-heading {
+        font-size: 58px;
+    }
+
+    .about-story-logo {
+        width: 160px;
+        height: 160px;
+    }
+
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-direction-card,
+    .about-service-card,
+    .about-service-card::before,
+    .about-service-icon,
+    .about-benefit-card,
+    .about-benefit-card > i {
+        transition: none;
+    }
+
+    .about-direction-card:hover,
+    .about-service-card:hover,
+    .about-benefit-card:hover {
+        transform: none;
+    }
+
+}
+
+/* ==================================================
+   ACTUAL U-CAN FITNESS STORY PHOTOGRAPH
+================================================== */
+
+.about-story-visual {
+    position: relative;
+    width: 100%;
+    min-height: 560px;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 12px;
+    background: #101010;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ================= STORY IMAGE ================= */
+
+.about-story-image {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center bottom;
+    z-index: 0;
+}
+
+
+/* ================= IMAGE OVERLAY ================= */
+
+.about-story-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.20) 0%,
+        transparent 30%,
+        transparent 75%,
+        rgba(0, 0, 0, 0.85) 100%
+    );
+
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+/* ================= ESTABLISHED BADGE ================= */
+
+.about-established-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background: #c2185b;
+    color: #ffffff;
+    border-radius: 6px;
+    text-align: center;
+    z-index: 3;
+}
+
+.about-established-badge span {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.about-established-badge strong {
+    display: block;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+
+/* ================= STORY CAPTION ================= */
+
+.about-story-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    z-index: 3;
+}
+
+.about-story-caption span {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.about-story-caption span:last-child {
+    color: #ff5c9d;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 991px) {
+
+    .about-story-visual {
+        min-height: 600px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 575px) {
+
+    .about-story-visual {
+        min-height: 420px;
+        border-radius: 8px;
+    }
+
+    .about-established-badge {
+        top: 12px;
+        right: 12px;
+        padding: 10px 15px;
+    }
+
+    .about-established-badge strong {
+        font-size: 28px;
+    }
+
+    .about-story-caption {
+        bottom: 15px;
+        left: 15px;
+        right: 15px;
+    }
+
+    .about-story-caption span {
+        font-size: 16px;
+    }
+
+}
+
+/* ==================================================
+   ABOUT US - MEET OUR TEAM
+================================================== */
+
+.about-team-section {
+    background: #fff5f8;
+}
+
+
+/* ================= TEAM VISUAL ================= */
+
+.about-team-visual {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #101010;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.about-team-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* ================= IMAGE LABEL ================= */
+
+.about-team-image-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 15px;
+    background: #101010;
+    border-top: 3px solid #c2185b;
+    color: #ffffff;
+}
+
+.about-team-image-label i {
+    color: #ff5c9d;
+    font-size: 20px;
+}
+
+.about-team-image-label span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* ================= TEAM DESCRIPTION ================= */
+
+.about-team-description {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+
+/* ================= TEAM VALUES ================= */
+
+.about-team-values {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.about-team-value {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 75px;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #f0dce4;
+    border-radius: 8px;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.about-team-value i {
+    color: #c2185b;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.about-team-value span {
+    color: #101010;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.about-team-value:hover {
+    transform: translateY(-3px);
+    border-color: #c2185b;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 991px) {
+
+    .about-team-visual {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 575px) {
+
+    .about-team-values {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .about-team-value {
+        min-height: 60px;
+        padding: 12px;
+    }
+
+    .about-team-image-label span {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .about-team-description {
+        font-size: 14px;
+    }
+
+    .about-team-section .btn-brand {
+        width: 100%;
+        justify-content: center;
     }
 
 }
@@ -111,14 +1212,11 @@
 
 @media (prefers-reduced-motion: reduce) {
 
-    .value-card,
-    .trainer-card,
-    .feature-card {
+    .about-team-value {
         transition: none;
     }
 
-    .value-card:hover,
-    .trainer-card:hover {
+    .about-team-value:hover {
         transform: none;
     }
 

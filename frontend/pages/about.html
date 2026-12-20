@@ -9,11 +9,23 @@
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Discover U-CAN FITNESS, a fitness centre exclusively for women. Explore our facilities, fitness guidance and membership options.">
-
-    <meta name="theme-color" content="#c2185b">
+          content="U-CAN FITNESS is a women-only gym established in 2022,
+          dedicated to empowering women through fitness, strength and confidence.">
 
     <title>About Us | U-CAN FITNESS</title>
+
+
+    <!-- ================= GOOGLE FONTS ================= -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
 
 
     <!-- ================= BOOTSTRAP ================= -->
@@ -28,43 +40,22 @@
           rel="stylesheet">
 
 
-    <!-- ================= GOOGLE FONTS ================= -->
-
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet">
-
-
-    <!-- ================= COMMON CSS ================= -->
+    <!-- ================= WEBSITE CSS ================= -->
 
     <link rel="stylesheet" href="../css/global.css">
 
     <link rel="stylesheet" href="../css/components.css">
 
-
-    <!-- ================= PAGE CSS ================= -->
-
     <link rel="stylesheet" href="../css/pages/about.css">
 
 </head>
 
-
 <body>
-
-
-    <!-- ================= ACCESSIBILITY ================= -->
-
-    <a href="#main-content"
-       class="visually-hidden-focusable position-absolute
-              bg-white text-dark p-3">
-
-        Skip to main content
-
-    </a>
 
 
     <!-- ================= NAVBAR ================= -->
 
-    <header id="navbar"></header>
+    <div id="navbar"></div>
 
 
     <!-- ================= BREADCRUMB ================= -->
@@ -72,94 +63,58 @@
     <div id="breadcrumb"></div>
 
 
-    <!-- ================= MAIN CONTENT ================= -->
-
-    <main id="main-content">
+    <main>
 
 
-        <!-- ================= REUSABLE HERO BANNER ================= -->
+        <!-- ================= PAGE BANNER ================= -->
 
         <div id="page-banner"></div>
 
 
-        <!-- ================= OUR STORY ================= -->
+        <!-- ================= ESTABLISHMENT STRIP ================= -->
 
-        <section class="section-padding">
+        <section class="about-identity-strip">
 
             <div class="container">
 
-                <div class="row align-items-center g-5">
+                <div class="row g-3 align-items-center text-center">
 
+                    <div class="col-md-4">
 
-                    <!-- BRAND LOGO -->
+                        <div class="identity-item">
 
-                    <div class="col-lg-6 text-center">
+                            <i class="bi bi-calendar-check"></i>
 
-                        <img src="../assets/images/brand/ucan-logo.svg"
-                             class="img-fluid about-brand-logo"
-                             alt="U-CAN FITNESS FOR HER Logo"
-                             width="320"
-                             height="320">
+                            <span>
+                                ESTABLISHED IN
+                                <span data-established-year>2022</span>
+                            </span>
+
+                        </div>
 
                     </div>
 
+                    <div class="col-md-4">
 
-                    <!-- ABOUT CONTENT -->
+                        <div class="identity-item">
 
-                    <div class="col-lg-6">
+                            <i class="bi bi-gender-female"></i>
 
-                        <span class="section-label">
+                            <span>EXCLUSIVELY FOR WOMEN</span>
 
-                            WHO WE ARE
+                        </div>
 
-                        </span>
+                    </div>
 
-                        <h2 class="section-title my-3">
+                    <div class="col-md-4">
 
-                            Her Strength.
-                            <br>
+                        <div class="identity-item">
 
-                            Her Confidence.
-                            <br>
+                            <i class="bi bi-heart-pulse"></i>
 
-                            <span class="text-brand">
+                            <span>FITNESS WITH PURPOSE</span>
 
-                                Her Space.
-
-                            </span>
-
-                        </h2>
-
-                        <p class="text-secondary lh-lg">
-
-                            U-CAN FITNESS is a fitness centre
-                            dedicated exclusively to women.
-
-                            We believe that fitness is about
-                            more than physical appearance.
-                            It is about strength, confidence,
-                            well-being and personal growth.
-
-                        </p>
-
-                        <p class="text-secondary lh-lg">
-
-                            From beginners to experienced
-                            fitness enthusiasts, U-CAN FITNESS
-                            welcomes women at different stages
-                            of their fitness journey.
-
-                        </p>
-
-                        <a href="facilities.html"
-                           class="btn btn-brand mt-3">
-
-                            Explore Our Facilities
-
-                            <i class="bi bi-arrow-right"
-                               aria-hidden="true"></i>
-
-                        </a>
+                        </div>
 
                     </div>
 
@@ -170,26 +125,203 @@
         </section>
 
 
-        <!-- ================= BRAND VALUES ================= -->
+        <!-- ================= OUR STORY ================= -->
 
-        <section class="section-padding bg-brand-light">
+        <section class="section-padding about-story-section"
+                 id="our-story">
 
             <div class="container">
 
+                <div class="row g-5 align-items-center">
 
-                <!-- SECTION HEADING -->
+
+                    <!-- ================= OUR STORY VISUAL ================= -->
+
+<div class="about-story-visual">
+
+    <!-- Actual U-CAN FITNESS Photograph -->
+
+    <img data-asset="assets/images/about/our-story.webp"
+         alt="U-CAN FITNESS team inside the gym"
+         class="about-story-image"
+         loading="lazy">
+
+    <!-- Establishment Badge -->
+
+    <div class="about-established-badge">
+
+        <span>ESTABLISHED</span>
+
+        <strong data-established-year>2022</strong>
+
+    </div>
+
+    <!-- Motivational Caption -->
+
+    <div class="about-story-caption">
+
+        <span>HER STRENGTH.</span>
+
+        <span>HER CONFIDENCE.</span>
+
+        <span>HER SPACE.</span>
+
+    </div>
+
+</div>
+
+
+                    <!-- Story Content -->
+
+                    <div class="col-lg-7">
+
+                        <span class="section-label">
+
+                            OUR STORY
+
+                        </span>
+
+                        <h2 class="about-heading mt-2">
+
+                            EMPOWERING WOMEN
+
+                            <span class="text-brand">
+                                THROUGH FITNESS.
+                            </span>
+
+                        </h2>
+
+                        <p class="about-lead">
+
+                            A dedicated fitness space exclusively
+                            for women since
+                            <span data-established-year>2022</span>.
+
+                        </p>
+
+                        <div class="about-story-content">
+
+                            <p>
+
+                                U-CAN FITNESS was established in
+                                <span data-established-year>2022</span>
+                                with a vision to create a dedicated
+                                fitness space exclusively for women.
+
+                                We believe that every woman deserves
+                                an opportunity to prioritize her health,
+                                improve her fitness, build strength,
+                                and feel confident about herself.
+
+                            </p>
+
+                            <p>
+
+                                Since our establishment, our goal has
+                                been to encourage women to adopt a
+                                healthier and more active lifestyle
+                                by providing a comfortable, supportive,
+                                and motivating workout environment.
+
+                            </p>
+
+                            <p>
+
+                                At U-CAN FITNESS, we understand that
+                                every woman has a unique fitness journey.
+                                Some may want to lose weight, some wish
+                                to improve their strength and stamina,
+                                while others simply want to stay active
+                                and maintain a healthy lifestyle.
+
+                            </p>
+
+                            <p>
+
+                                Whatever your goal may be, we are here
+                                to support and motivate you at every step.
+
+                            </p>
+
+                            <p class="mb-0">
+
+                                Our gym is exclusively designed for ladies,
+                                offering a welcoming environment where
+                                women can exercise comfortably, focus on
+                                themselves, and work towards their
+                                personal fitness goals.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= OUR PURPOSE ================= -->
+
+        <section class="about-purpose-section section-padding">
+
+            <div class="container text-center">
+
+                <span class="section-label">
+
+                    MORE THAN FITNESS
+
+                </span>
+
+                <h2 class="about-heading mt-2">
+
+                    EVERY WOMAN.
+
+                    <br>
+
+                    EVERY GOAL.
+
+                    <span class="text-brand">
+                        EVERY JOURNEY.
+                    </span>
+
+                </h2>
+
+                <p class="about-purpose-description mx-auto">
+
+                    Fitness is personal. Whether you are beginning
+                    your journey, building strength, improving stamina,
+                    or maintaining an active lifestyle, U-CAN FITNESS
+                    is a space to focus on yourself and your goals.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= VISION AND MISSION ================= -->
+
+        <section class="section-padding about-direction-section"
+                 id="vision-mission">
+
+            <div class="container">
 
                 <div class="text-center mb-5">
 
                     <span class="section-label">
 
-                        WHAT WE BELIEVE
+                        WHAT DRIVES US
 
                     </span>
 
-                    <h2 class="section-title mt-3">
+                    <h2 class="about-heading mt-2">
 
-                        Fitness With Purpose
+                        OUR VISION & MISSION.
 
                     </h2>
 
@@ -199,103 +331,294 @@
                 <div class="row g-4">
 
 
-                    <!-- OUR MISSION -->
+                    <!-- Vision -->
 
-                    <div class="col-md-4">
+                    <div class="col-lg-6">
 
-                        <div class="card value-card border-0
-                                    shadow-sm h-100">
+                        <article class="about-direction-card">
 
-                            <div class="card-body p-4">
+                            <span class="direction-number">
+                                01
+                            </span>
 
-                                <i class="bi bi-bullseye value-icon"
-                                   aria-hidden="true"></i>
+                            <div class="direction-icon">
 
-                                <h3 class="h4 mt-4">
-
-                                    Our Mission
-
-                                </h3>
-
-                                <p class="text-secondary lh-lg mb-0">
-
-                                    To encourage women to pursue
-                                    fitness and build confidence
-                                    through regular physical activity.
-
-                                </p>
+                                <i class="bi bi-eye"></i>
 
                             </div>
 
-                        </div>
+                            <h3>Our Vision</h3>
+
+                            <p>
+
+                                To become a trusted fitness destination
+                                for women by inspiring them to lead
+                                healthier, stronger, and more confident
+                                lives.
+
+                            </p>
+
+                            <p class="mb-0">
+
+                                We aim to build a community where
+                                fitness becomes an essential part
+                                of every woman's lifestyle.
+
+                            </p>
+
+                        </article>
 
                     </div>
 
 
-                    <!-- OUR VISION -->
+                    <!-- Mission -->
 
-                    <div class="col-md-4">
+                    <div class="col-lg-6">
 
-                        <div class="card value-card border-0
-                                    shadow-sm h-100">
+                        <article class="about-direction-card">
 
-                            <div class="card-body p-4">
+                            <span class="direction-number">
+                                02
+                            </span>
 
-                                <i class="bi bi-eye value-icon"
-                                   aria-hidden="true"></i>
+                            <div class="direction-icon">
 
-                                <h3 class="h4 mt-4">
-
-                                    Our Vision
-
-                                </h3>
-
-                                <p class="text-secondary lh-lg mb-0">
-
-                                    To promote a culture where women
-                                    prioritise their health, strength
-                                    and personal well-being.
-
-                                </p>
+                                <i class="bi bi-bullseye"></i>
 
                             </div>
 
-                        </div>
+                            <h3>Our Mission</h3>
+
+                            <p>
+
+                                Our mission is to empower women through
+                                fitness, promote health awareness,
+                                and encourage consistency in
+                                physical activity.
+
+                            </p>
+
+                            <p class="mb-0">
+
+                                We strive to make fitness accessible,
+                                enjoyable, and motivating for women
+                                of different age groups and fitness levels.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FITNESS SERVICES ================= -->
+
+        <section class="section-padding about-services-section"
+                 id="fitness-services">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="section-label">
+
+                        TRAIN WITH PURPOSE
+
+                    </span>
+
+                    <h2 class="about-heading mt-2">
+
+                        OUR FITNESS SERVICES.
+
+                    </h2>
+
+                    <p class="about-section-description mx-auto">
+
+                        Different fitness goals.
+                        One dedicated space for women.
+
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4">
+
+
+                    <!-- Weight Loss -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-service-card">
+
+                            <div class="about-service-icon">
+
+                                <i class="bi bi-fire"></i>
+
+                            </div>
+
+                            <h3>Weight Loss Programs</h3>
+
+                            <p>
+
+                                Supporting healthy and sustainable
+                                weight management.
+
+                            </p>
+
+                        </article>
 
                     </div>
 
 
-                    <!-- OUR PHILOSOPHY -->
+                    <!-- Strength Training -->
 
-                    <div class="col-md-4">
+                    <div class="col-md-6 col-lg-4">
 
-                        <div class="card value-card border-0
-                                    shadow-sm h-100">
+                        <article class="about-service-card">
 
-                            <div class="card-body p-4">
+                            <div class="about-service-icon">
 
-                                <i class="bi bi-heart value-icon"
-                                   aria-hidden="true"></i>
-
-                                <h3 class="h4 mt-4">
-
-                                    Our Philosophy
-
-                                </h3>
-
-                                <p class="text-secondary lh-lg mb-0">
-
-                                    Every woman has her own journey.
-                                    Fitness should celebrate personal
-                                    progress rather than comparison.
-
-                                </p>
+                                <i class="bi bi-lightning-charge"></i>
 
                             </div>
 
-                        </div>
+                            <h3>Strength Training</h3>
+
+                            <p>
+
+                                Improving muscle strength,
+                                endurance, and overall fitness.
+
+                            </p>
+
+                        </article>
 
                     </div>
+
+
+                    <!-- Cardio Training -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-service-card">
+
+                            <div class="about-service-icon">
+
+                                <i class="bi bi-heart-pulse"></i>
+
+                            </div>
+
+                            <h3>Cardio Training</h3>
+
+                            <p>
+
+                                Enhancing cardiovascular health
+                                and stamina.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Body Toning -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-service-card">
+
+                            <div class="about-service-icon">
+
+                                <i class="bi bi-person-arms-up"></i>
+
+                            </div>
+
+                            <h3>Body Toning</h3>
+
+                            <p>
+
+                                Building a stronger
+                                and fitter body.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- General Fitness -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-service-card">
+
+                            <div class="about-service-icon">
+
+                                <i class="bi bi-activity"></i>
+
+                            </div>
+
+                            <h3>General Fitness</h3>
+
+                            <p>
+
+                                Promoting an active
+                                and healthy lifestyle.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Beginner-Friendly Workouts -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-service-card">
+
+                            <div class="about-service-icon">
+
+                                <i class="bi bi-stars"></i>
+
+                            </div>
+
+                            <h3>Beginner-Friendly Workouts</h3>
+
+                            <p>
+
+                                Helping women confidently
+                                begin their fitness journey.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+
+                <div class="text-center mt-5">
+
+                    <a data-page="pages/facilities.html"
+                       class="btn btn-outline-brand">
+
+                        Explore Our Facilities
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
 
                 </div>
 
@@ -306,12 +629,10 @@
 
         <!-- ================= WHY CHOOSE US ================= -->
 
-        <section class="section-padding">
+        <section class="section-padding about-benefits-section"
+                 id="why-choose-us">
 
             <div class="container">
-
-
-                <!-- SECTION HEADING -->
 
                 <div class="text-center mb-5">
 
@@ -321,9 +642,9 @@
 
                     </span>
 
-                    <h2 class="section-title mt-3">
+                    <h2 class="about-heading mt-2">
 
-                        Why Choose U-CAN?
+                        WHY U-CAN FITNESS?
 
                     </h2>
 
@@ -333,134 +654,134 @@
                 <div class="row g-4">
 
 
-                    <!-- WOMEN ONLY -->
+                    <!-- Women Only -->
 
-                    <div class="col-md-6">
+                    <div class="col-md-6 col-lg-4">
 
-                        <div class="d-flex gap-3 p-4 border
-                                    rounded-3 h-100 feature-card">
+                        <article class="about-benefit-card">
 
-                            <i class="bi bi-gender-female
-                                      fs-2 text-brand flex-shrink-0"
-                               aria-hidden="true"></i>
+                            <i class="bi bi-gender-female"></i>
 
-                            <div>
+                            <h3>Exclusively for Women</h3>
 
-                                <h3 class="h5">
+                            <p>
 
-                                    Exclusively For Women
+                                A fitness space dedicated
+                                exclusively to women's fitness.
 
-                                </h3>
+                            </p>
 
-                                <p class="text-secondary mb-0">
-
-                                    A dedicated fitness space
-                                    designed for women.
-
-                                </p>
-
-                            </div>
-
-                        </div>
+                        </article>
 
                     </div>
 
 
-                    <!-- FITNESS EQUIPMENT -->
+                    <!-- Comfortable Environment -->
 
-                    <div class="col-md-6">
+                    <div class="col-md-6 col-lg-4">
 
-                        <div class="d-flex gap-3 p-4 border
-                                    rounded-3 h-100 feature-card">
+                        <article class="about-benefit-card">
 
-                            <i class="bi bi-lightning-charge
-                                      fs-2 text-brand flex-shrink-0"
-                               aria-hidden="true"></i>
+                            <i class="bi bi-house-heart"></i>
 
-                            <div>
+                            <h3>Comfortable Environment</h3>
 
-                                <h3 class="h5">
+                            <p>
 
-                                    Fitness Equipment
+                                A friendly and comfortable
+                                workout environment.
 
-                                </h3>
+                            </p>
 
-                                <p class="text-secondary mb-0">
-
-                                    A variety of cardio and
-                                    strength training equipment.
-
-                                </p>
-
-                            </div>
-
-                        </div>
+                        </article>
 
                     </div>
 
 
-                    <!-- FITNESS GUIDANCE -->
+                    <!-- Motivation -->
 
-                    <div class="col-md-6">
+                    <div class="col-md-6 col-lg-4">
 
-                        <div class="d-flex gap-3 p-4 border
-                                    rounded-3 h-100 feature-card">
+                        <article class="about-benefit-card">
 
-                            <i class="bi bi-person-check
-                                      fs-2 text-brand flex-shrink-0"
-                               aria-hidden="true"></i>
+                            <i class="bi bi-heart"></i>
 
-                            <div>
+                            <h3>Support & Motivation</h3>
 
-                                <h3 class="h5">
+                            <p>
 
-                                    Fitness Guidance
+                                A supportive and motivating
+                                atmosphere.
 
-                                </h3>
+                            </p>
 
-                                <p class="text-secondary mb-0">
-
-                                    Training support for your
-                                    individual fitness goals.
-
-                                </p>
-
-                            </div>
-
-                        </div>
+                        </article>
 
                     </div>
 
 
-                    <!-- GYM TIMINGS -->
+                    <!-- Personal Goals -->
 
-                    <div class="col-md-6">
+                    <div class="col-md-6 col-lg-4">
 
-                        <div class="d-flex gap-3 p-4 border
-                                    rounded-3 h-100 feature-card">
+                        <article class="about-benefit-card">
 
-                            <i class="bi bi-clock-history
-                                      fs-2 text-brand flex-shrink-0"
-                               aria-hidden="true"></i>
+                            <i class="bi bi-bullseye"></i>
 
-                            <div>
+                            <h3>Individual Fitness Goals</h3>
 
-                                <h3 class="h5">
+                            <p>
 
-                                    Convenient Timings
+                                Focus on your own fitness
+                                goals and personal progress.
 
-                                </h3>
+                            </p>
 
-                                <p class="text-secondary mb-0">
+                        </article>
 
-                                    Flexible morning and evening
-                                    workout hours.
+                    </div>
 
-                                </p>
 
-                            </div>
+                    <!-- All Fitness Levels -->
 
-                        </div>
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-benefit-card">
+
+                            <i class="bi bi-graph-up-arrow"></i>
+
+                            <h3>All Fitness Levels</h3>
+
+                            <p>
+
+                                Encouragement for beginners
+                                as well as regular gym members.
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Community -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="about-benefit-card">
+
+                            <i class="bi bi-people"></i>
+
+                            <h3>Positive Community</h3>
+
+                            <p>
+
+                                A positive community that inspires
+                                women to stay consistent.
+
+                            </p>
+
+                        </article>
 
                     </div>
 
@@ -471,114 +792,143 @@
         </section>
 
 
-        <!-- ================= GYM TIMINGS ================= -->
+        <!-- ================= OUR PHILOSOPHY ================= -->
 
-        <section class="section-padding bg-brand-dark text-white">
+        <section class="section-padding about-philosophy-section"
+                 id="our-philosophy">
 
             <div class="container">
 
-                <div class="row align-items-center g-5">
+                <div class="row justify-content-center">
 
-
-                    <!-- TIMINGS INTRODUCTION -->
-
-                    <div class="col-lg-5">
+                    <div class="col-lg-9 text-center">
 
                         <span class="section-label">
 
-                            MAKE TIME FOR YOURSELF
+                            WHAT WE BELIEVE
 
                         </span>
 
-                        <h2 class="section-title my-3">
+                        <div class="philosophy-quote-icon">
 
-                            Our Gym Timings
+                            <i class="bi bi-quote"></i>
+
+                        </div>
+
+                        <h2 class="about-heading">
+
+                            FITNESS IS MORE THAN
+
+                            <br>
+
+                            <span class="philosophy-highlight">
+
+                                PHYSICAL APPEARANCE.
+
+                            </span>
 
                         </h2>
 
-                        <p class="text-white-50 lh-lg mb-0">
+                        <p class="philosophy-description">
 
-                            Find a convenient time to work out
-                            and make fitness a part of your
-                            everyday routine.
+                            We believe fitness is not just about
+                            weight loss or physical appearance.
+
+                            It is about good health, mental well-being,
+                            strength, confidence, and self-love.
+
+                        </p>
+
+
+                        <div class="philosophy-values">
+
+                            <span>
+
+                                <i class="bi bi-heart-pulse"></i>
+
+                                Health
+
+                            </span>
+
+                            <span>
+
+                                <i class="bi bi-lightning-charge"></i>
+
+                                Strength
+
+                            </span>
+
+                            <span>
+
+                                <i class="bi bi-stars"></i>
+
+                                Confidence
+
+                            </span>
+
+                            <span>
+
+                                <i class="bi bi-heart"></i>
+
+                                Self-Love
+
+                            </span>
+
+                        </div>
+
+
+                        <div class="philosophy-statement">
+
+                            <p>Every small step matters.</p>
+
+                            <p>Every workout counts.</p>
+
+                            <p>Every woman has the potential to become stronger.</p>
+
+                        </div>
+
+
+                        <p class="philosophy-description mb-0">
+
+                            At U-CAN FITNESS, we don't just encourage
+                            women to work out; we inspire them
+                            to believe in themselves.
 
                         </p>
 
                     </div>
 
+                </div>
 
-                    <!-- TIMINGS DETAILS -->
+            </div>
 
-                    <div class="col-lg-7">
+        </section>
 
-                        <div class="bg-white text-dark
-                                    rounded-3 p-4 p-md-5">
+        <!-- ================= MEET OUR TEAM ================= -->
 
+<section class="about-team-section section-padding">
 
-                            <!-- MONDAY TO SATURDAY -->
+    <div class="container">
 
-                            <div class="d-flex flex-wrap
-                                        justify-content-between
-                                        align-items-center gap-2
-                                        border-bottom pb-3">
+        <div class="row align-items-center g-5">
 
-                                <span class="fw-semibold">
+            <!-- Team Photograph -->
 
-                                    Monday – Saturday
+            <div class="col-lg-6">
 
-                                </span>
+                <div class="about-team-visual">
 
-                                <span class="text-brand fw-semibold"
-                                      id="weekdayTiming">
+                    <img
+                        data-asset="assets/images/trainers/team-group.webp"
+                        alt="U-CAN FITNESS team"
+                        class="about-team-image"
+                        loading="lazy">
 
-                                    6 AM – 10 PM
+                    <div class="about-team-image-label">
 
-                                </span>
+                        <i class="bi bi-people-fill"></i>
 
-                            </div>
-
-
-                            <!-- SUNDAY -->
-
-                            <div class="d-flex flex-wrap
-                                        justify-content-between
-                                        align-items-center gap-2
-                                        border-bottom py-3">
-
-                                <span class="fw-semibold">
-
-                                    Sunday
-
-                                </span>
-
-                                <span class="text-brand fw-semibold"
-                                      id="sundayTiming">
-
-                                    8 AM – 1 PM
-
-                                </span>
-
-                            </div>
-
-
-                            <!-- HOLIDAY -->
-
-                            <div class="d-flex align-items-center
-                                        gap-2 pt-3">
-
-                                <i class="bi bi-info-circle text-brand"
-                                   aria-hidden="true"></i>
-
-                                <span class="text-secondary small"
-                                      id="holidayTiming">
-
-                                    Last Sunday of every month closed.
-
-                                </span>
-
-                            </div>
-
-                        </div>
+                        <span>ONE TEAM. ONE PURPOSE.</span>
 
                     </div>
 
@@ -586,155 +936,148 @@
 
             </div>
 
-        </section>
 
+            <!-- Team Introduction -->
 
-        <!-- ================= TRAINERS ================= -->
-
-        <section class="section-padding bg-brand-light">
-
-            <div class="container">
-
-
-                <!-- SECTION HEADING -->
-
-                <div class="text-center mb-5">
-
-                    <span class="section-label">
-
-                        MEET OUR TEAM
-
-                    </span>
-
-                    <h2 class="section-title mt-3">
-
-                        Our Fitness Trainers
-
-                    </h2>
-
-                    <p class="text-secondary mt-3">
-
-                        Guidance and support throughout
-                        your fitness journey.
-
-                    </p>
-
-                </div>
-
-
-                <div class="row justify-content-center g-4">
-
-
-                    <!-- TRAINER CARD -->
-
-                    <div class="col-sm-8 col-md-6 col-lg-4">
-
-                        <div class="card border-0 shadow-sm
-                                    trainer-card text-center h-100">
-
-                            <div class="card-body p-4 p-md-5">
-
-
-                                <!-- TRAINER PHOTO PLACEHOLDER -->
-
-                                <div class="trainer-avatar mx-auto mb-4">
-
-                                    <i class="bi bi-person"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-
-                                <!-- TRAINER DETAILS -->
-
-                                <h3 class="h4">
-
-                                    Ankita
-
-                                </h3>
-
-                                <p class="text-brand fw-semibold">
-
-                                    Fitness Trainer
-
-                                </p>
-
-                                <span class="badge text-bg-dark px-3 py-2">
-
-                                    2 Years of Experience
-
-                                </span>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= CALL TO ACTION ================= -->
-
-        <section class="section-padding bg-brand-dark text-white">
-
-            <div class="container text-center">
+            <div class="col-lg-6">
 
                 <span class="section-label">
 
-                    BELIEVE IN YOURSELF
+                    THE PEOPLE BEHIND U-CAN
 
                 </span>
 
-                <h2 class="display-5 fw-bold my-3">
+                <h2 class="about-heading mt-3">
 
-                    Your Journey. Your Strength.
+                    STRONGER
+
+                    <span class="text-brand">TOGETHER.</span>
 
                 </h2>
 
-                <p class="text-white-50">
+                <p class="about-team-description">
 
-                    Start your fitness journey with U-CAN FITNESS.
+                    Behind every fitness journey is a team that
+                    believes in the power of encouragement,
+                    dedication and consistent progress.
+
+                </p>
+
+                <p class="about-team-description">
+
+                    At U-CAN FITNESS, our team is committed to
+                    creating a supportive and motivating environment
+                    where women can work towards their individual
+                    fitness goals with confidence.
 
                 </p>
 
 
-                <div class="d-flex flex-column flex-sm-row
-                            justify-content-center gap-3 mt-4">
+                <!-- Team Values -->
 
+                <div class="about-team-values">
 
-                    <!-- MEMBERSHIP BUTTON -->
+                    <div class="about-team-value">
 
-                    <a href="membership.html"
-                       class="btn btn-brand">
+                        <i class="bi bi-person-check"></i>
 
-                        Explore Membership
+                        <span>Personal Training</span>
 
-                        <i class="bi bi-arrow-right"
-                           aria-hidden="true"></i>
+                    </div>
 
-                    </a>
+                    <div class="about-team-value">
 
+                        <i class="bi bi-people"></i>
 
-                    <!-- CONTACT BUTTON -->
+                        <span>General Training</span>
 
-                    <a href="contact.html"
-                       class="btn btn-outline-light px-4 py-3
-                              d-inline-flex align-items-center
-                              justify-content-center gap-2">
+                    </div>
 
-                        <i class="bi bi-telephone"
-                           aria-hidden="true"></i>
+                    <div class="about-team-value">
 
-                        Contact Us
+                        <i class="bi bi-heart-pulse"></i>
 
-                    </a>
+                        <span>Fitness Guidance</span>
+
+                    </div>
+
+                    <div class="about-team-value">
+
+                        <i class="bi bi-stars"></i>
+
+                        <span>Supportive Environment</span>
+
+                    </div>
 
                 </div>
+
+
+                <!-- Team Page Button -->
+
+                <a href="trainers.html"
+                   data-page="pages/trainers.html"
+                   class="btn-brand mt-4">
+
+                    Meet Our Team
+
+                    <i class="bi bi-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- ================= BRAND CLOSING SECTION ================= -->
+
+        <section class="section-padding about-closing-section">
+
+            <div class="container text-center">
+
+                <div class="about-closing-logo">
+
+                    <img
+                        data-asset="assets/images/brand/ucan-logo.svg"
+                        alt="U-CAN FITNESS">
+
+                </div>
+
+                <span class="section-label">
+
+                    U-CAN FITNESS — ONLY FOR LADIES
+
+                </span>
+
+                <div class="about-closing-message">
+
+                    <p>Believe in Yourself.</p>
+
+                    <p>Build Your Strength.</p>
+
+                    <p>Transform Your Life.</p>
+
+                </div>
+
+                <h2 class="about-closing-heading">
+
+                    BECAUSE
+
+                    <span>YOU CAN!</span>
+
+                </h2>
+
+                <div class="about-closing-divider"></div>
+
+                <p class="about-closing-tagline">
+
+                    FITNESS FOR HER
+
+                </p>
 
             </div>
 
@@ -749,7 +1092,7 @@
     <div id="footer"></div>
 
 
-    <!-- ================= BOOTSTRAP JS ================= -->
+    <!-- ================= BOOTSTRAP JAVASCRIPT ================= -->
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
@@ -764,7 +1107,6 @@
     <!-- ================= PAGE JAVASCRIPT ================= -->
 
     <script src="../js/pages/about.js"></script>
-
 
 </body>
 

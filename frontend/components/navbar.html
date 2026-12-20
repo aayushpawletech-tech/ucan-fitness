@@ -1,62 +1,84 @@
 <!-- ================= TOP BAR ================= -->
 
-<div class="gym-topbar text-white">
+<div class="gym-topbar">
 
-    <div class="container-fluid px-lg-5">
+    <div class="container">
 
-        <div class="d-flex justify-content-between
-                    align-items-center gap-3">
+        <div class="d-flex flex-wrap justify-content-between
+                    align-items-center gap-2">
 
-            <div class="d-flex align-items-center gap-2">
+            <!-- ================= CONTACT INFORMATION ================= -->
 
-                <i class="bi bi-lightning-charge-fill"></i>
+<div class="d-flex flex-wrap align-items-center gap-3">
 
-                <span class="topbar-tagline">
-                    HER STRENGTH. HER SPACE.
-                </span>
+    <!-- Phone Number -->
 
-            </div>
+    <div class="topbar-contact">
 
-            <div class="d-none d-md-flex align-items-center gap-4">
+        <i class="bi bi-telephone-fill"></i>
 
-                <span>
-                    <i class="bi bi-clock me-1"></i>
-                    Mon – Sat: 6 AM – 10 PM
-                </span>
+        <a data-contact="phone"
+           aria-label="Call U-CAN FITNESS">
+        </a>
 
-                <span>
-                    <i class="bi bi-gender-female me-1"></i>
-                    Exclusively For Women
-                </span>
+    </div>
 
-            </div>
+    <!-- Email Address -->
+
+    <div class="topbar-contact">
+
+        <i class="bi bi-envelope-fill"></i>
+
+        <a data-contact="email"
+           aria-label="Email U-CAN FITNESS">
+        </a>
+
+    </div>
+
+</div>
+
+
+            <!-- Social Media -->
 
             <div class="d-flex align-items-center gap-3">
 
                 <a data-social="facebook"
-                   aria-label="Facebook"
                    target="_blank"
-                   rel="noopener noreferrer">
+                   rel="noopener noreferrer"
+                   aria-label="Facebook"
+                   title="Facebook">
 
                     <i class="bi bi-facebook"></i>
 
                 </a>
 
                 <a data-social="instagram"
-                   aria-label="Instagram"
                    target="_blank"
-                   rel="noopener noreferrer">
+                   rel="noopener noreferrer"
+                   aria-label="Instagram"
+                   title="Instagram">
 
                     <i class="bi bi-instagram"></i>
 
                 </a>
 
-                <a data-social="google"
-                   aria-label="Find us on Google"
+                <a data-social="whatsapp"
                    target="_blank"
-                   rel="noopener noreferrer">
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp"
+                   title="WhatsApp">
 
-                    <i class="bi bi-google"></i>
+                    <i class="bi bi-whatsapp"></i>
+
+                </a>
+
+                <a data-social="google"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Google Maps"
+                title="Get Directions">
+
+                    <i class="bi bi-geo-alt-fill"></i>
 
                 </a>
 
@@ -74,29 +96,26 @@
 <nav class="navbar navbar-expand-lg gym-navbar"
      aria-label="Main navigation">
 
-    <div class="container-fluid px-3 px-lg-5">
+    <div class="container">
 
-
-        <!-- BRAND -->
+        <!-- Brand Logo -->
 
         <a class="navbar-brand gym-brand"
            data-page="index.html">
 
             <img data-asset="assets/images/brand/ucan-logo.svg"
-                 class="navbar-logo"
-                 alt="U-CAN FITNESS Logo"
-                 width="76"
-                 height="76">
+                 alt="U-CAN FITNESS - Fitness For Her"
+                 class="navbar-logo">
 
-            <div class="brand-identity">
+            <div class="gym-brand-text">
 
-                <span class="brand-name">
+                <span class="gym-brand-name">
 
                     U-CAN <span>FITNESS</span>
 
                 </span>
 
-                <span class="brand-tagline">
+                <span class="gym-brand-tagline">
 
                     FITNESS FOR HER
 
@@ -107,9 +126,9 @@
         </a>
 
 
-        <!-- MOBILE TOGGLE -->
+        <!-- Mobile Menu Button -->
 
-        <button class="navbar-toggler gym-toggler"
+        <button class="navbar-toggler"
                 type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#mainNavbar"
@@ -117,20 +136,19 @@
                 aria-expanded="false"
                 aria-label="Toggle navigation">
 
-            <i class="bi bi-list" aria-hidden="true"></i>
+            <span class="navbar-toggler-icon"></span>
 
         </button>
 
 
-        <!-- NAVIGATION -->
+        <!-- Navigation Links -->
 
         <div class="collapse navbar-collapse"
              id="mainNavbar">
 
-            <ul class="navbar-nav mx-auto align-items-lg-center">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
 
-
-                <!-- HOME -->
+                <!-- Home -->
 
                 <li class="nav-item">
 
@@ -144,7 +162,7 @@
                 </li>
 
 
-                <!-- ABOUT -->
+                <!-- About Us -->
 
                 <li class="nav-item">
 
@@ -158,31 +176,30 @@
                 </li>
 
 
-                <!-- FACILITIES -->
+                <!-- Facilities -->
 
                 <li class="nav-item dropdown">
 
-                    <button class="nav-link dropdown-toggle"
-                            type="button"
-                            data-bs-toggle="dropdown"
-                            aria-expanded="false">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false">
 
                         Facilities
 
-                    </button>
+                    </a>
 
-                    <ul class="dropdown-menu gym-dropdown">
+                    <ul class="dropdown-menu">
 
                         <li>
 
                             <a class="dropdown-item"
                                data-page="pages/facilities.html">
 
-                                <i class="bi bi-grid"></i>
+                                <i class="bi bi-grid me-2"></i>
 
-                                <span>
-                                    All Facilities
-                                </span>
+                                All Facilities
 
                             </a>
 
@@ -193,11 +210,9 @@
                             <a class="dropdown-item"
                                data-page="pages/facilities.html#services">
 
-                                <i class="bi bi-heart-pulse"></i>
+                                <i class="bi bi-heart-pulse me-2"></i>
 
-                                <span>
-                                    Our Services
-                                </span>
+                                Our Services
 
                             </a>
 
@@ -208,11 +223,22 @@
                             <a class="dropdown-item"
                                data-page="pages/facilities.html#machinery">
 
-                                <i class="bi bi-lightning-charge"></i>
+                                <i class="bi bi-lightning-charge me-2"></i>
 
-                                <span>
-                                    Gym Equipment
-                                </span>
+                                Gym Equipment
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a class="dropdown-item"
+                               data-page="pages/facilities.html#amenities">
+
+                                <i class="bi bi-stars me-2"></i>
+
+                                Amenities
 
                             </a>
 
@@ -222,8 +248,20 @@
 
                 </li>
 
+                <!-- ================= OUR TEAM ================= -->
 
-                <!-- MEMBERSHIP -->
+                <li class="nav-item">
+
+                    <a class="nav-link"
+                    data-page="pages/trainers.html">
+
+                        Our Team
+
+                    </a>
+
+                </li>
+
+                <!-- Membership -->
 
                 <li class="nav-item">
 
@@ -237,7 +275,7 @@
                 </li>
 
 
-                <!-- CONTACT -->
+                <!-- Contact Us -->
 
                 <li class="nav-item">
 
@@ -251,23 +289,6 @@
                 </li>
 
             </ul>
-
-
-            <!-- NAVBAR ACTION -->
-
-            <div class="navbar-actions">
-
-                <a class="btn gym-join-btn"
-                   data-page="pages/membership.html">
-
-                    Join Now
-
-                    <i class="bi bi-arrow-up-right"
-                       aria-hidden="true"></i>
-
-                </a>
-
-            </div>
 
         </div>
 

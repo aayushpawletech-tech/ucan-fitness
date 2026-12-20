@@ -1,0 +1,639 @@
+/* ================= SECTION HEADINGS ================= */
+
+.facility-heading {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.5px;
+}
+
+
+/* ================= QUICK NAVIGATION ================= */
+
+.facility-navigation {
+    background: #ffffff;
+    border-bottom: 1px solid #f1d5e1;
+}
+
+.facility-nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    color: var(--brand-dark);
+    font-size: 14px;
+    font-weight: 600;
+
+    background: var(--brand-light);
+    border: 1px solid #f1d5e1;
+    border-radius: 6px;
+
+    transition: all 0.25s ease;
+}
+
+.facility-nav-link i {
+    color: var(--brand-accent);
+    font-size: 18px;
+}
+
+.facility-nav-link:hover,
+.facility-nav-link:focus-visible {
+    background: var(--brand-accent);
+    color: white;
+    border-color: var(--brand-accent);
+}
+
+.facility-nav-link:hover i,
+.facility-nav-link:focus-visible i {
+    color: white;
+}
+
+
+/* ================= SERVICE CARDS ================= */
+
+.service-card {
+    position: relative;
+
+    padding: 32px 25px;
+
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.service-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 4px;
+
+    background: var(--brand-accent);
+
+    transition: width 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #e8b7cc;
+    box-shadow: 0 15px 35px rgba(194, 24, 91, 0.10);
+}
+
+.service-card:hover::before {
+    width: 100%;
+}
+
+.service-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 24px;
+
+    color: var(--brand-accent);
+    background: var(--brand-light);
+
+    font-size: 30px;
+
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    background: var(--brand-accent);
+    color: white;
+}
+
+.service-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666666;
+    margin-bottom: 0;
+}
+
+
+/* ================= EQUIPMENT SEARCH ================= */
+
+.equipment-search {
+    min-height: 55px;
+}
+
+.equipment-search .input-group-text {
+    background: white;
+    color: var(--brand-accent);
+
+    border-color: #e1cbd5;
+    border-right: 0;
+
+    padding: 0 18px;
+}
+
+.equipment-search .form-control {
+    min-height: 55px;
+
+    font-size: 14px;
+
+    border-color: #e1cbd5;
+    border-left: 0;
+}
+
+.equipment-search .form-control:focus {
+    border-color: var(--brand-accent);
+    box-shadow: none;
+}
+
+.equipment-search:focus-within {
+    outline: 2px solid var(--brand-accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+.equipment-search .btn {
+    background: white;
+    border-color: #e1cbd5;
+    color: #666666;
+
+    padding: 0 20px;
+}
+
+.equipment-search .btn:hover {
+    background: var(--brand-accent);
+    color: white;
+    border-color: var(--brand-accent);
+}
+
+.equipment-search .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#equipmentSearch::-webkit-search-cancel-button {
+    display: none;
+}
+
+
+/* ================= CATEGORY FILTERS ================= */
+
+.equipment-filter {
+    padding: 12px 24px;
+
+    background: white;
+    color: var(--brand-dark);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    border: 1px solid #e1cbd5;
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.equipment-filter:hover {
+    border-color: var(--brand-accent);
+    color: var(--brand-accent);
+}
+
+.equipment-filter.active {
+    background: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(194, 24, 91, 0.20);
+}
+
+.equipment-filter:focus-visible {
+    outline: 3px solid #ff5c9d;
+    outline-offset: 3px;
+}
+
+
+/* ================= EQUIPMENT COUNT ================= */
+
+#equipmentCount {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* ================= EQUIPMENT CARDS ================= */
+
+.equipment-card {
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+
+    background: white;
+
+    border: 1px solid #eadce2;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.equipment-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--brand-accent);
+
+    box-shadow: 0 12px 30px rgba(194, 24, 91, 0.12);
+}
+
+
+/* ================= EQUIPMENT IMAGE ================= */
+
+.equipment-image-wrapper {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 220px;
+
+    background: #f8f5f6;
+
+    overflow: hidden;
+}
+
+.equipment-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    padding: 15px;
+
+    transition: transform 0.4s ease;
+}
+
+.equipment-card:hover .equipment-image {
+    transform: scale(1.05);
+}
+
+
+/* ================= IMAGE FALLBACK ================= */
+
+.equipment-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 20px;
+
+    background: var(--brand-light);
+    color: var(--brand-accent);
+
+    text-align: center;
+}
+
+.equipment-placeholder i {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.equipment-placeholder span {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+
+/* ================= EQUIPMENT BADGES ================= */
+
+.equipment-category {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    background: var(--brand-light);
+    color: var(--brand-accent);
+
+    font-size: 11px;
+    font-weight: 600;
+
+    border-radius: 4px;
+}
+
+.equipment-quantity {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    padding: 6px 12px;
+
+    background: var(--brand-dark);
+    color: white;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    border-radius: 5px;
+}
+
+
+/* ================= EQUIPMENT CONTENT ================= */
+
+.equipment-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex-grow: 1;
+
+    padding: 22px;
+}
+
+.equipment-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+
+    margin-top: 14px;
+    margin-bottom: 10px;
+}
+
+.equipment-content p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #666666;
+
+    margin-bottom: 0;
+}
+
+
+/* ================= NO SEARCH RESULTS ================= */
+
+#noEquipmentResults {
+    background: white;
+
+    border: 1px dashed #e1cbd5;
+    border-radius: 12px;
+}
+
+#noEquipmentResults h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#noEquipmentResults p {
+    font-size: 14px;
+}
+
+
+/* ================= AMENITIES ================= */
+
+.amenity-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    padding: 30px;
+
+    background: white;
+
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.amenity-card:hover {
+    background: var(--brand-light);
+    border-color: #e8b7cc;
+
+    transform: translateY(-4px);
+}
+
+.amenity-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 70px;
+    height: 70px;
+
+    background: var(--brand-accent);
+    color: white;
+
+    font-size: 30px;
+
+    border-radius: 12px;
+}
+
+.amenity-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+.amenity-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ================= MEMBERSHIP CTA ================= */
+
+.facility-cta {
+    background: linear-gradient(
+        120deg,
+        #101010 0%,
+        #241019 60%,
+        #650e34 100%
+    );
+}
+
+.facility-cta .section-label {
+    color: #ff5c9d;
+}
+
+.facility-cta p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+
+    color: rgba(255, 255, 255, 0.80);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.facility-cta .btn {
+    min-height: 52px;
+    padding: 14px 28px;
+    font-weight: 600;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 991px) {
+
+    .service-card {
+        padding: 26px 22px;
+    }
+
+    .equipment-image-wrapper {
+        height: 200px;
+    }
+
+    .amenity-card {
+        padding: 25px;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 767px) {
+
+    .facility-heading {
+        font-size: 40px;
+    }
+
+    .facility-navigation nav {
+        gap: 8px !important;
+    }
+
+    .facility-nav-link {
+        padding: 10px 12px;
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .facility-nav-link i {
+        font-size: 15px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+    .service-icon {
+        width: 55px;
+        height: 55px;
+
+        font-size: 25px;
+        margin-bottom: 18px;
+    }
+
+    .equipment-filter {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .equipment-image-wrapper {
+        height: 220px;
+    }
+
+    .equipment-content {
+        padding: 20px;
+    }
+
+    .amenity-card {
+        padding: 22px;
+        gap: 15px;
+    }
+
+    .amenity-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 25px;
+    }
+
+    .amenity-card h3 {
+        font-size: 17px;
+    }
+
+    .facility-cta .btn {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 375px) {
+
+    .facility-heading {
+        font-size: 34px;
+    }
+
+    .facility-nav-link {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .equipment-filter {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .facility-nav-link,
+    .facility-nav-link i,
+    .service-card,
+    .service-card::before,
+    .service-icon,
+    .equipment-filter,
+    .equipment-card,
+    .equipment-image,
+    .amenity-card {
+        transition: none !important;
+    }
+
+    .service-card:hover,
+    .equipment-card:hover,
+    .equipment-card:hover .equipment-image,
+    .amenity-card:hover {
+        transform: none;
+    }
+
+}

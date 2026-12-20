@@ -1,62 +1,37 @@
-// ================= INITIALIZE ABOUT PAGE =================
+/* ==================================================
+   U-CAN FITNESS | FITNESS FOR HER
+   ABOUT US PAGE
+================================================== */
+
+
+/* ================= ESTABLISHMENT YEAR ================= */
+
+function initializeEstablishmentYear() {
+
+    const establishedYear = BRAND.establishedYear;
+
+    if (!establishedYear) return;
+
+    document.querySelectorAll("[data-established-year]")
+        .forEach(element => {
+
+            element.textContent = establishedYear;
+
+        });
+
+}
+
+
+/* ================= INITIALIZE ABOUT PAGE ================= */
 
 function initializeAboutPage() {
 
-    initializeGymTimings();
+    initializeEstablishmentYear();
 
 }
 
 
-// ================= GYM TIMINGS =================
-
-function initializeGymTimings() {
-
-    if (typeof BRAND === "undefined" || !BRAND.timings) {
-
-        console.warn("Gym timings configuration unavailable.");
-
-        return;
-
-    }
-
-
-    const weekdayTiming =
-        document.getElementById("weekdayTiming");
-
-    const sundayTiming =
-        document.getElementById("sundayTiming");
-
-    const holidayTiming =
-        document.getElementById("holidayTiming");
-
-
-    if (weekdayTiming && BRAND.timings.weekdays) {
-
-        weekdayTiming.textContent =
-            BRAND.timings.weekdays;
-
-    }
-
-
-    if (sundayTiming && BRAND.timings.sunday) {
-
-        sundayTiming.textContent =
-            BRAND.timings.sunday;
-
-    }
-
-
-    if (holidayTiming && BRAND.timings.holiday) {
-
-        holidayTiming.textContent =
-            BRAND.timings.holiday;
-
-    }
-
-}
-
-
-// ================= START APPLICATION =================
+/* ================= START APPLICATION ================= */
 
 document.addEventListener(
     "DOMContentLoaded",

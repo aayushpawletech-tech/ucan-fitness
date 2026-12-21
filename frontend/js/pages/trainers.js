@@ -25,7 +25,7 @@ const TRAINERS = [
         category: "personal",
         designation: "Personal Trainer",
         experience: "10+ Years",
-        certification: "IFSI",
+        certification: "",
         image: "trainer-01.webp",
         description: "",
         active: true
@@ -37,7 +37,7 @@ const TRAINERS = [
         category: "personal",
         designation: "Personal Trainer",
         experience: "9 Years",
-        certification: "IFSI",
+        certification: "",
         image: "trainer-02.webp",
         description: "",
         active: true
@@ -49,7 +49,7 @@ const TRAINERS = [
         category: "personal",
         designation: "Personal Trainer",
         experience: "5+ Years",
-        certification: "IFSI",
+        certification: "",
         image: "trainer-03.webp",
         description: "",
         active: true
@@ -88,7 +88,7 @@ const TRAINERS = [
         category: "general",
         designation: "General Trainer",
         experience: "2 Years",
-        certification: "IFSI",
+        certification: "",
         image: "trainer-06.webp",
         description: "",
         active: true
